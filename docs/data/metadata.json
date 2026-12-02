@@ -2,13 +2,13 @@
   "title": "Montreal Fun Unlocked",
   "source": "https://montreal.hasthings.com/api/events",
   "sourceDocumentation": "https://montreal.hasthings.com/feeds",
-  "lastSuccessfulCollection": "2026-11-30T23:11:02Z",
-  "collectionDateFixedEst": "2026-11-30",
-  "windowFrom": "2026-11-30T23:10:00Z",
-  "windowTo": "2027-01-29T23:10:00Z",
+  "lastSuccessfulCollection": "2026-12-02T07:38:23Z",
+  "collectionDateFixedEst": "2026-12-02",
+  "windowFrom": "2026-12-02T07:38:00Z",
+  "windowTo": "2027-01-31T07:38:00Z",
   "windowDays": 60,
   "timezone": "America/Toronto",
-  "uniqueShowtimeCount": 1234,
+  "uniqueShowtimeCount": 1272,
   "outOfWindowRemoved": 0,
   "duplicatesRemoved": 0,
   "pagesRetrieved": 3,
@@ -20,7 +20,7 @@
   "reportedTotalsByPage": [
     501,
     1001,
-    1234
+    1272
   ],
   "paginationComplete": true,
   "license": {
