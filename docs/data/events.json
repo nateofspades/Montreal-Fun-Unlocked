@@ -3,13 +3,13 @@
     "title": "Montreal Fun Unlocked",
     "source": "https://montreal.hasthings.com/api/events",
     "sourceDocumentation": "https://montreal.hasthings.com/feeds",
-    "lastSuccessfulCollection": "2026-12-02T07:38:23Z",
-    "collectionDateFixedEst": "2026-12-02",
-    "windowFrom": "2026-12-02T07:38:00Z",
-    "windowTo": "2027-01-31T07:38:00Z",
+    "lastSuccessfulCollection": "2026-12-03T12:21:45Z",
+    "collectionDateFixedEst": "2026-12-03",
+    "windowFrom": "2026-12-03T12:21:00Z",
+    "windowTo": "2027-02-01T12:21:00Z",
     "windowDays": 60,
     "timezone": "America/Toronto",
-    "uniqueShowtimeCount": 1272,
+    "uniqueShowtimeCount": 1266,
     "outOfWindowRemoved": 0,
     "duplicatesRemoved": 0,
     "pagesRetrieved": 3,
@@ -21,7 +21,7 @@
     "reportedTotalsByPage": [
       501,
       1001,
-      1272
+      1266
     ],
     "paginationComplete": true,
     "license": {
@@ -34,2128 +34,6 @@
     "attribution": "Data: Has Things (hasthings.com)"
   },
   "showtimes": [
-    {
-      "id": "0c502c94-a827-4baa-826c-86d32d4050ab",
-      "eventId": "18ec31f6-a617-4d0c-be49-f20e6fcd0af5",
-      "slug": "atelier-les-bougeottes-yoga-18-mois-3-ans-inscrire-seulement-les-enfants",
-      "title": "Atelier Les bougeottes - YOGA (4-5 ANS) (INSCRIRE SEULEMENT LES ENFANTS)",
-      "category": "community",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T15:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "bibliotheque-yves-ryan",
-        "name": "Bibliothèque Yves Ryan",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/atelier-les-bougeottes-yoga-18-mois-3-ans-inscrire-seulement-les-enfants",
-      "ticketUrl": "https://lepointdevente.com/billets/8zy261104001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "0e7b44b8-576a-4cc7-a438-933022b0ce7e",
-      "eventId": "0c088bb4-1305-4ad9-ac77-462dd8006be1",
-      "slug": "visionboard-workshop-event-career-edition",
-      "title": "VisionBoard Workshop Event: Career Edition",
-      "category": "film",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T18:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-02T20:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "apathy-is-boring",
-        "name": "Apathy Is Boring",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/visionboard-workshop-event-career-edition",
-      "ticketUrl": "https://www.eventbrite.com/e/visionboard-workshop-event-career-edition-tickets-2005652993093",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "film",
-          "label": "Film"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "f14c43c0-797d-4a78-9e7a-12d5425967c1",
-      "eventId": "7d4fd7a7-00b3-41ae-b029-7ae9dd809cc1",
-      "slug": "23-decembre-miryam-bouchard",
-      "title": "23 décembre - Miryam Bouchard",
-      "category": "film",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T18:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "maison-culturelle-et-communautaire-de-montreal-nord",
-        "name": "Maison culturelle et communautaire de Montréal-Nord",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/23-decembre-miryam-bouchard",
-      "ticketUrl": "https://lepointdevente.com/billets/8zy261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "e846ddf3-dc0c-4ea5-a68b-9cf42f984166",
-      "eventId": "9bc49d60-1cc7-4144-ab61-ff1157279dd3",
-      "slug": "noel-une-tradition-en-chanson",
-      "title": "Noël, Une Tradition En Chanson",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T19:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 25,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "cabaret-du-casino-de-montreal",
-        "name": "CABARET DU CASINO DE MONTREAL",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/noel-une-tradition-en-chanson",
-      "ticketUrl": "https://www.ticketmaster.ca/noel-une-tradition-en-chanson-montreal-quebec-12-01-2026/event/31006386F266B191",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "4acef6e0-5798-44b1-ae6e-1f4a86d2eb04",
-      "eventId": "cd45d364-5e0d-4e3e-b0c6-f679f8d2c240",
-      "slug": "atelier-de-conversation-en-francais-avec-guy",
-      "title": "Atelier de conversation en français avec Guy",
-      "category": "community",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T21:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "bibliotheque-saul-bellow",
-        "name": "Bibliothèque Saul-Bellow",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/atelier-de-conversation-en-francais-avec-guy",
-      "ticketUrl": "https://lepointdevente.com/billets/ev3260923003",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "0c94374b-4b96-4073-8efe-7cdf3e2f2958",
-      "eventId": "c45dfce6-392c-4a4b-a131-0adfac28a267",
-      "slug": "atelier-pour-adultes-the-et-esquisse",
-      "title": "ATELIER POUR ADULTES : Thé et esquisse",
-      "category": "community",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T22:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "centre-culturel-stewart-hall-cultural-centre-pointe-claire-qc",
-        "name": "Centre culturel Stewart Hall Cultural Centre, Pointe-Claire, QC",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/atelier-pour-adultes-the-et-esquisse",
-      "ticketUrl": "https://lepointdevente.com/billets/18o261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "cd0725d1-6795-4f43-9a20-4529f68c5a13",
-      "eventId": "73cf3b9b-8734-4178-8bae-9cf59e633708",
-      "slug": "soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes",
-      "title": "Soirée Live Jazz au Bootlegger - Moment Velour pour 2 ou 4 personnes",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T22:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "bootlegger-cocktail-bar",
-        "name": "Bootlegger cocktail bar",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes",
-      "ticketUrl": "https://www.eventbrite.ca/e/soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes-tickets-2000272907111",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "860b5352-e6ae-43f4-bdd2-f3727cbe1031",
-      "eventId": "0d0b0a9f-f2bd-46ff-8e79-abcbef10190f",
-      "slug": "conference-sur-l-actualite-jurisprudentielle-en-matiere-de-sols-contamines-au-qu",
-      "title": "Conférence sur l'actualité jurisprudentielle en matière de sols contaminés au Québec et Cocktail de réseautage",
-      "category": "talks",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T22:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "fasken",
-        "name": "Fasken",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/conference-sur-l-actualite-jurisprudentielle-en-matiere-de-sols-contamines-au-qu",
-      "ticketUrl": "https://lepointdevente.com/billets/gd2261202002",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "04525b13-0407-4a1d-bbbf-aab1c6766c14",
-      "eventId": "d00d6ffa-52ea-481a-94a4-af48a08614ac",
-      "slug": "ithaca-77-the-barr-bros-and-felber-amis-summer-tour",
-      "title": "Ithaca 77' )The Barr Bros & Felber + amis) || Summer Tour",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T23:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "le-nomad",
-        "name": "Le NOMAD",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/ithaca-77-the-barr-bros-and-felber-amis-summer-tour",
-      "ticketUrl": "https://lepointdevente.com/billets/pop261015001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "08cf7243-572f-4aa5-b610-5d792a786ac5",
-      "eventId": "7801536b-f84f-4c51-bfa9-ad02a046ad89",
-      "slug": "queen-at-sea-2026-12-02",
-      "title": "Queen at Sea",
-      "category": "film",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T23:15:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "cinema-moderne",
-        "name": "Cinéma Moderne",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/queen-at-sea-2026-12-02",
-      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21239",
-      "sources": [
-        "Cinéma Moderne horaire"
-      ],
-      "tags": [
-        {
-          "kind": "presentation",
-          "tag": "voa",
-          "label": "VOA"
-        },
-        {
-          "kind": "provider",
-          "tag": "cinema-moderne-horaire",
-          "label": "Cinéma Moderne horaire"
-        }
-      ]
-    },
-    {
-      "id": "ce3ce0bf-58a7-4375-9b21-574ba8142a96",
-      "eventId": "cc3707dc-8aa3-4956-8b4a-42113a63d7dd",
-      "slug": "soiree-salsa-cours-and-social-2026-10-28",
-      "title": "Soiree Salsa - Cours & Social",
-      "category": "dj-party",
-      "status": "scheduled",
-      "startsAt": "2026-12-02T23:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "m-montreal",
-        "name": "M Montréal",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/soiree-salsa-cours-and-social-2026-10-28",
-      "ticketUrl": "https://www.eventbrite.ca/e/soiree-salsa-cours-social-tickets-1979115406457",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "39d9ef6a-5ac0-43ed-b17c-81bdbbb14bcc",
-      "eventId": "bae6add9-b237-4d6e-8757-f35822c26128",
-      "slug": "laval-rocket-vs-toronto-marlies",
-      "title": "Laval Rocket vs. Toronto Marlies",
-      "category": "sports",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 76,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "place-bell",
-        "name": "Place Bell",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/laval-rocket-vs-toronto-marlies",
-      "ticketUrl": "https://www.ticketmaster.ca/laval-rocket-vs-toronto-marlies-laval-quebec-02-26-2027/event/31006512DC0C816A",
-      "sources": [
-        "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)",
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "ahl",
-          "label": "AHL"
-        },
-        {
-          "kind": "genre",
-          "tag": "hockey",
-          "label": "Hockey"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-pinned-venues-fairmount-theatre-theatre-manuvie",
-          "label": "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "37d920c0-7150-4efe-9beb-cc893cf169c0",
-      "eventId": "2f58c4c2-0a71-4cd9-aecb-17fd6d1779b3",
-      "slug": "pepper-rodage-de-nouvelles-blagues",
-      "title": "Pepper - Rodage de nouvelles blagues",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 26,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "le-terminal-comedie-club",
-        "name": "Le Terminal Comédie Club",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/pepper-rodage-de-nouvelles-blagues",
-      "ticketUrl": "https://lepointdevente.com/billets/erz261104002",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "a02258c5-2bf5-400d-b95a-6c27d3a3dba4",
-      "eventId": "7d4fd7a7-00b3-41ae-b029-7ae9dd809cc1",
-      "slug": "23-decembre-miryam-bouchard",
-      "title": "23 décembre - Miryam Bouchard",
-      "category": "film",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "maison-culturelle-et-communautaire-de-montreal-nord",
-        "name": "Maison culturelle et communautaire de Montréal-Nord",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/23-decembre-miryam-bouchard",
-      "ticketUrl": "https://lepointdevente.com/billets/8zy261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "bd5509aa-f22f-4f48-9495-362c74ed51ac",
-      "eventId": "564bda33-8778-4017-8bac-a9e83af7765f",
-      "slug": "drink-and-draw-2026-12-02",
-      "title": "Drink & Draw",
-      "category": "community",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "bar-le-cocktail",
-        "name": "Bar Le Cocktail",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/drink-and-draw-2026-12-02",
-      "ticketUrl": "https://lepointdevente.com/billets/5i3261202001",
-      "sources": [
-        "Lepointdevente Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        }
-      ]
-    },
-    {
-      "id": "7b1b9710-f077-4757-b573-cab5e4295387",
-      "eventId": "6e822543-4f48-414b-90b2-a27e8b9b0ee1",
-      "slug": "shakespeare-off-the-ruff",
-      "title": "Shakespeare, Off the Ruff",
-      "category": "theatre",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "aux-angles-ronds",
-        "name": "Aux Angles Ronds",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/shakespeare-off-the-ruff",
-      "ticketUrl": "https://lepointdevente.com/billets/1nh261202003",
-      "sources": [
-        "Lepointdevente Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        }
-      ]
-    },
-    {
-      "id": "e98f84a1-0fcd-42d0-b2ca-ae95b41fcd1a",
-      "eventId": "38ad5961-4958-4233-8b08-8d8a2f238345",
-      "slug": "soiree-d-humour-gratuite-a-rosemont-bar-la-petite-boite",
-      "title": "Soirée d'humour gratuite à Rosemont (Bar La Petite Boîte)",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T01:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "la-petite-boite",
-        "name": "La Petite Boîte",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/soiree-d-humour-gratuite-a-rosemont-bar-la-petite-boite",
-      "ticketUrl": "https://www.eventbrite.com/e/soiree-dhumour-gratuite-a-rosemont-bar-la-petite-boite-tickets-2004596141020",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "3e301164-d3f6-4be1-9c57-6226d61581c8",
-      "eventId": "cc4ed22d-f439-433c-8526-d0b1c121de1f",
-      "slug": "the-veg-launch-party",
-      "title": "The Veg Launch Party",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "la-sotterenea",
-        "name": "La Sotterenea",
-        "neighbourhood": "Mile End"
-      },
-      "url": "https://montreal.hasthings.com/events/the-veg-launch-party",
-      "ticketUrl": "https://www.venuepilot.co/en/events/204474/orders/new",
-      "sources": [
-        "Casa del Popolo listings"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "casa-del-popolo",
-          "label": "Casa del Popolo"
-        }
-      ]
-    },
-    {
-      "id": "1eac677a-607f-4fb8-9ae1-df8168163400",
-      "eventId": "84908fb3-ee91-4d73-8ad3-a95fd629eba5",
-      "slug": "montreal-canadiens-vs-tampa-bay-lightning",
-      "title": "Montreal Canadiens vs. Tampa Bay Lightning",
-      "category": "sports",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 60,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "centre-bell",
-        "name": "Centre Bell",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/montreal-canadiens-vs-tampa-bay-lightning",
-      "ticketUrl": "https://www.ticketmaster.ca/montreal-canadiens-vs-tampa-bay-lightning-montreal-quebec-03-18-2027/event/310064FACA7E8693",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "hockey",
-          "label": "Hockey"
-        },
-        {
-          "kind": "genre",
-          "tag": "nhl",
-          "label": "NHL"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "8e43c667-2d3a-4c19-8100-4fd7e09e308a",
-      "eventId": "c61037a3-6ba9-4533-b50d-bc04167321cb",
-      "slug": "montreal-vs-tampa",
-      "title": "Montréal vs. Tampa",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": "2026-12-02T23:30:00.000Z",
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 49,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "club-soda",
-        "name": "Club Soda",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/montreal-vs-tampa",
-      "ticketUrl": "https://lepointdevente.com/billets/clb261202001?lang=fr",
-      "sources": [
-        "Club Soda",
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "sport",
-          "label": "Sport"
-        },
-        {
-          "kind": "provider",
-          "tag": "club-soda",
-          "label": "Club Soda"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "200a65ac-5eda-4615-9ee3-ec03a504eef9",
-      "eventId": "9bc49d60-1cc7-4144-ab61-ff1157279dd3",
-      "slug": "noel-une-tradition-en-chanson",
-      "title": "Noël, Une Tradition En Chanson",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 25,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "cabaret-du-casino-de-montreal",
-        "name": "CABARET DU CASINO DE MONTREAL",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/noel-une-tradition-en-chanson",
-      "ticketUrl": "https://www.ticketmaster.ca/noel-une-tradition-en-chanson-montreal-quebec-12-01-2026/event/31006386F266B191",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "a56ea109-6ee8-4572-9363-09cec9636736",
-      "eventId": "41b63553-e9b9-4d15-a1ad-7c155c42d788",
-      "slug": "la-guitare-de-schubert-et-paganini",
-      "title": "La Guitare De Schubert Et Paganini",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "salle-paul-desmarais-du-centre-canadien-d-architecture",
-        "name": "Salle Paul-Desmarais du Centre canadien d'Architecture",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/la-guitare-de-schubert-et-paganini",
-      "ticketUrl": "https://lepointdevente.com/billets/dwv261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "a52d5c79-acad-4517-a178-9d8e2db9ae37",
-      "eventId": "21b118f9-0cc1-473b-b418-c4db6c68bf13",
-      "slug": "les-mercredis-de-l-humour-au-siboire",
-      "title": "Les Mercredis de l'Humour au Siboire",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "siboire-saint-laurent",
-        "name": "Siboire Saint-Laurent",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/les-mercredis-de-l-humour-au-siboire",
-      "ticketUrl": "https://lepointdevente.com/billets/lesmercredisdel-humourausiboire-2decembre",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "700d3446-fb69-4e31-91b0-78d984176699",
-      "eventId": "0f129c59-5028-4791-b2e4-f06129a315e4",
-      "slug": "mujer-flavia-garcia-et-jose-maria-gianelli",
-      "title": "MUJER - Flavia Garcia et José Maria Gianelli",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "centre-sanaaq-salle-de-spectacle",
-        "name": "Centre Sanaaq - Salle de spectacle",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/mujer-flavia-garcia-et-jose-maria-gianelli",
-      "ticketUrl": "https://lepointdevente.com/billets/ut9261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "f9954eec-5e2f-489e-ab97-973348db9a6b",
-      "eventId": "257db230-c444-46f4-9c51-5e74fe305161",
-      "slug": "semites-2-2026-10-07",
-      "title": "Sémites! 2",
-      "category": "other",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "l-ideal-bar-and-contenus",
-        "name": "l'idéal bar & contenus",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/semites-2-2026-10-07",
-      "ticketUrl": "https://lepointdevente.com/billets/f8u261007001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "6e86878f-c160-4d0e-b42e-709d75d001c1",
-      "eventId": "4bcedbc9-dde4-4278-a8e5-1b92156a11dc",
-      "slug": "swing-dance-live-band-at-mercredis-swing",
-      "title": "SWING DANCE LIVE BAND at Mercredis Swing!",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "cafe-la-ligne-verte",
-        "name": "Café La Ligne Verte",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/swing-dance-live-band-at-mercredis-swing",
-      "ticketUrl": "https://www.eventbrite.com/e/swing-dance-live-band-at-mercredis-swing-tickets-1997988019952",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "fadc421e-5793-48c4-893e-2332da84a38f",
-      "eventId": "4d645104-9197-4e4c-b21a-5b3316c4bc37",
-      "slug": "baby-jane",
-      "title": "Baby Jane",
-      "category": "theatre",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:30:00.000Z",
-      "doorsAt": "2026-12-03T00:00:00.000Z",
-      "nightDate": "2026-12-02",
-      "ageRestriction": "All ages",
-      "importance": 49,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "theatre-fairmount",
-        "name": "Théâtre Fairmount",
-        "neighbourhood": "Mile End"
-      },
-      "url": "https://montreal.hasthings.com/events/baby-jane",
-      "ticketUrl": "https://www.universe.com/events/baby-jane-tickets-RHPK96",
-      "sources": [
-        "Théâtre Fairmount calendar",
-        "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)",
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "dance-electronic",
-          "label": "Dance/Electronic"
-        },
-        {
-          "kind": "provider",
-          "tag": "theatre-fairmount",
-          "label": "Théâtre Fairmount"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-pinned-venues-fairmount-theatre-theatre-manuvie",
-          "label": "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "aa213fec-5a21-4147-aeb7-06c087c08d7e",
-      "eventId": "d17dc3e4-d5d5-4ac3-96f8-c6c799237ca5",
-      "slug": "sans-limite-improvisation",
-      "title": "Sans Limite : Improvisation",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 38,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "theatre-la-comedie-de-montreal",
-        "name": "Théâtre La Comédie de Montréal",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/sans-limite-improvisation",
-      "ticketUrl": "https://www.eventbrite.ca/e/sans-limite-improvisation-tickets-1995020467924",
-      "sources": [
-        "Eventbrite — Montréal directory",
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "dance",
-          "label": "Dance"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "291838c7-01c6-40e7-82e5-c20dae59bb50",
-      "eventId": "afc4dce6-d8db-4766-8e6a-21a7ee5c94d6",
-      "slug": "bleood-kill-your-idols-tour",
-      "title": "bleood - KILL YOUR IDOLS TOUR",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 25,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "le-studio-td",
-        "name": "Le Studio TD",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/bleood-kill-your-idols-tour",
-      "ticketUrl": "https://www.ticketmaster.ca/bleood-kill-your-idols-tour-montreal-quebec-12-02-2026/event/3100650E9C9D6174",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "hip-hop-rap",
-          "label": "Hip-Hop/Rap"
-        },
-        {
-          "kind": "genre",
-          "tag": "trap",
-          "label": "Trap"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "2e59ed31-bf73-47aa-b7e6-45aefe34974a",
-      "eventId": "7a6e2cc6-de7c-48e8-9647-b34063eb7fd3",
-      "slug": "chris-klafford-a-sinner-s-tour",
-      "title": "Chris Kläfford - A sinner's tour",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "theatre-manuvie",
-        "name": "Théâtre Manuvie",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/chris-klafford-a-sinner-s-tour",
-      "ticketUrl": "https://www.ticketmaster.ca/chris-klafford-a-sinners-tour-brossard-quebec-12-02-2026/event/31006433A33B3E35",
-      "sources": [
-        "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)",
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "alternative-rock",
-          "label": "Alternative Rock"
-        },
-        {
-          "kind": "genre",
-          "tag": "rock",
-          "label": "Rock"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-pinned-venues-fairmount-theatre-theatre-manuvie",
-          "label": "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "586713cc-f812-4513-9784-26f6a4bef551",
-      "eventId": "2d99b9de-3005-4cea-b3ce-f897f57c1100",
-      "slug": "mcgill-student-s-comedy-club",
-      "title": "In a Faraway Land...Comedy and Improv Show",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:00:00.000Z",
-      "doorsAt": "2026-12-03T00:00:00.000Z",
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "theatre-sainte-catherine",
-        "name": "Théâtre Sainte-Catherine",
-        "neighbourhood": "Quartier des Spectacles"
-      },
-      "url": "https://montreal.hasthings.com/events/mcgill-student-s-comedy-club",
-      "ticketUrl": "https://lepointdevente.com/billets/tsc261202001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Théâtre Sainte-Catherine calendar"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "theatre-sainte-catherine",
-          "label": "Théâtre Sainte-Catherine"
-        }
-      ]
-    },
-    {
-      "id": "05dfebbf-0a48-40e5-a350-653a3b26b26a",
-      "eventId": "2f784aa3-0616-4c94-912e-96d46be32547",
-      "slug": "les-mercredis-100-humour",
-      "title": "Les Mercredis 100% Humour (Édition Finale de Saison)",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "l-abreuvoir-bar-et-terrasse",
-        "name": "L'Abreuvoir Bar et Terrasse",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/les-mercredis-100-humour",
-      "ticketUrl": "https://lepointdevente.com/billets/zlb260923001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "03908305-4be3-4ecf-abbc-d6610f4f09fd",
-      "eventId": "e71b1af3-cb35-48eb-8f50-52b41902cde4",
-      "slug": "la-soiree-d-humour-mercredi-jockey",
-      "title": "Soirée Stand up mercredi Jockey",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "bar-le-jockey",
-        "name": "Bar le Jockey",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/la-soiree-d-humour-mercredi-jockey",
-      "ticketUrl": "https://lepointdevente.com/billets/rnl260923001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "60028d09-9672-46c7-a35b-538287243c15",
-      "eventId": "78d2a4a8-be0f-44eb-ba9a-8d67f6977774",
-      "slug": "wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-english",
-      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in English",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "lord-william-pub",
-        "name": "Lord William Pub",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-english",
-      "ticketUrl": "https://lepointdevente.com/billets/61z261021001",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "5b27a538-f495-4eb8-a9d7-d114ef3f6bf6",
-      "eventId": "344485e2-e205-4135-93e4-2cdf1abb9de5",
-      "slug": "etienne-coppee-un-petit-spectacle-de-noel-chez-bozo",
-      "title": "Étienne Coppée • Un petit spectacle de Noël Chez Bozo",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "chez-bozo",
-        "name": "Chez Bozo",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/etienne-coppee-un-petit-spectacle-de-noel-chez-bozo",
-      "ticketUrl": "https://lepointdevente.com/billets/etienne-coppee-2026-12-02",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "6037bb21-2e2a-4992-9446-5f50c904cf14",
-      "eventId": "6ea57c81-904a-43c8-a83b-7465344dec87",
-      "slug": "anthony-pregent",
-      "title": "Anthony Prégent",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "la-toscadura",
-        "name": "La Toscadura",
-        "neighbourhood": "Plateau-Mont-Royal"
-      },
-      "url": "https://montreal.hasthings.com/events/anthony-pregent",
-      "ticketUrl": "https://tickets.venuepilot.com/e/anthony-pregent-2027-03-24-la-toscadura-montreal-c64301",
-      "sources": [
-        "Casa del Popolo listings"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "casa-del-popolo",
-          "label": "Casa del Popolo"
-        }
-      ]
-    },
-    {
-      "id": "88e233e8-02ea-4b70-b99f-71c160d0f119",
-      "eventId": "f417c63b-8e2d-49bc-aa83-f43350f468ac",
-      "slug": "dogtown-ft-doodad",
-      "title": "Dogtown, ft. Doodad",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "ptit-ours",
-        "name": "P'tit Ours",
-        "neighbourhood": "Mile End"
-      },
-      "url": "https://montreal.hasthings.com/events/dogtown-ft-doodad",
-      "ticketUrl": "https://www.venuepilot.co/en/events/199406/orders/new",
-      "sources": [
-        "Casa del Popolo listings"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "casa-del-popolo",
-          "label": "Casa del Popolo"
-        }
-      ]
-    },
-    {
-      "id": "6432903f-fff5-4bdd-a787-d43ade3447f0",
-      "eventId": "ca08f5d4-bdaa-47d4-bb68-51c76c7390fd",
-      "slug": "groovy-mercredi-jazz-montreal-live-jazz-band-and-free-entry-2026-11-11",
-      "title": "Groovy Mercredi Jazz | Montreal Live Jazz Band & Free Entry",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T04:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "bootlegger-cocktail-bar",
-        "name": "Bootlegger cocktail bar",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/groovy-mercredi-jazz-montreal-live-jazz-band-and-free-entry-2026-11-11",
-      "ticketUrl": "https://www.eventbrite.ca/e/groovy-mercredi-jazz-montreal-live-jazz-band-free-entry-tickets-2003780262706",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "53f89254-6eb4-46cf-85fd-768d25c2ae03",
-      "eventId": "fbec10d6-e717-4320-b88f-c75950ec1488",
-      "slug": "p-o-forget",
-      "title": "P-O Forget",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "le-club-dix30",
-        "name": "Le Club DIX30",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/p-o-forget",
-      "ticketUrl": "https://www.ticketmaster.ca/po-forget-brossard-quebec-12-02-2026/event/310064ABD727AB2C",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "f47703eb-21bb-4139-92e2-34520c390a52",
-      "eventId": "d05382fe-1c46-4327-81ac-21a932ae8f62",
-      "slug": "rachella-wred-couva-and-kerri",
-      "title": "Rachella Wred, Couvo & Kerri",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": "18+",
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "casa-del-popolo",
-        "name": "Casa del Popolo",
-        "neighbourhood": "Mile End"
-      },
-      "url": "https://montreal.hasthings.com/events/rachella-wred-couva-and-kerri",
-      "ticketUrl": "https://www.venuepilot.co/en/events/193896/orders/new",
-      "sources": [
-        "Casa del Popolo listings"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "casa-del-popolo",
-          "label": "Casa del Popolo"
-        }
-      ]
-    },
-    {
-      "id": "f084a270-a119-4a01-b0da-3faaf73612ab",
-      "eventId": "7c5a4666-d935-4d44-9396-9316495779ef",
-      "slug": "stand-up-comedy-show-wednesday-8-00pm-at-the-montreal-comedy-club-2026-09-30",
-      "title": "Stand-Up Comedy Show (Wednesday 8:00pm ) at The Montreal Comedy Club",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "estrella-restaurant",
-        "name": "Estrella Restaurant",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/stand-up-comedy-show-wednesday-8-00pm-at-the-montreal-comedy-club-2026-09-30",
-      "ticketUrl": "https://www.eventbrite.ca/e/stand-up-comedy-show-wednesday-800pm-at-the-montreal-comedy-club-tickets-1292600766689",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "4a84fd76-a93d-4cc5-b9b0-aec37e614285",
-      "eventId": "2b90faf2-8a97-4339-ae52-3f878488986d",
-      "slug": "the-comedy-lab-show-wednesday-november-25th-2026",
-      "title": "The Comedy Lab Show - Wednesday December 9th, 2026",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "the-comedy-nest",
-        "name": "The Comedy Nest",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/the-comedy-lab-show-wednesday-november-25th-2026",
-      "ticketUrl": "https://www.eventbrite.ca/e/the-comedy-lab-show-wednesday-december-2nd-2026-tickets-2004533367262",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "fe607088-f212-42e9-b863-aa2a35d4c470",
-      "eventId": "4c296882-3760-4548-af02-297bdfa1e3e1",
-      "slug": "trivia-night-at-hurley-s-2026-11-04",
-      "title": "Trivia Night At Hurley's",
-      "category": "community",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "hurley-s-irish-pub",
-        "name": "Hurley's Irish Pub",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/trivia-night-at-hurley-s-2026-11-04",
-      "ticketUrl": "https://www.eventbrite.ca/e/trivia-night-at-hurleys-tickets-1316580370329",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "gaming",
-          "label": "Gaming"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "18d71e91-738b-4e52-bfcb-7ca54bcbbdc9",
-      "eventId": "6ea49d9e-b77e-4379-a115-7db375f68fb4",
-      "slug": "wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
-      "title": "WEDNESDAY Comedy Show in Montreal | Open Mic in Griffintown - December 23",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "lord-william-pub",
-        "name": "Lord William Pub",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
-      "ticketUrl": "https://www.eventbrite.ca/e/wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16-tickets-2003266631421",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "3b75f0eb-3d1c-45f1-8e2c-bfe1e143edd8",
-      "eventId": "42e0e2de-6688-4e00-8df0-6c2b59bbc91b",
-      "slug": "tuesday-comedy-show-in-montreal-open-mic-in-griffintown-october-6",
-      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "lord-william-pub",
-        "name": "Lord William Pub",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/tuesday-comedy-show-in-montreal-open-mic-in-griffintown-october-6",
-      "ticketUrl": "https://www.eventbrite.ca/e/tuesday-comedy-show-in-montreal-open-mic-in-griffintown-october-6-tickets-1994070338060",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "32f5a746-6e71-4ff5-a4d2-f4d8df73b572",
-      "eventId": "6c649732-7ad3-420f-9fba-ad841b443151",
-      "slug": "the-comedy-showcase-montreal-wednesday-english-stand-up-comedy-show-2026-11-18",
-      "title": "The Comedy Showcase Montreal | Wednesday English Stand-Up Comedy Show",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:05:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T02:35:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "estrella-restaurant",
-        "name": "Estrella Restaurant",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/the-comedy-showcase-montreal-wednesday-english-stand-up-comedy-show-2026-11-18",
-      "ticketUrl": "https://www.eventbrite.com/e/the-comedy-showcase-montreal-wednesday-english-stand-up-comedy-show-tickets-2004933402779",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "a53b15d7-b317-4a5f-91f1-e4fe4996c5c2",
-      "eventId": "bd123b7c-98b1-4659-ade4-52ef8b07ae26",
-      "slug": "impro-le-bloc-match-double-28-octobre-aux-angles-ronds",
-      "title": "Impro Le Bloc - Bleus + Jaunes (2 décembre @Aux Angles Ronds)",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "aux-angles-ronds",
-        "name": "Aux Angles Ronds",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/impro-le-bloc-match-double-28-octobre-aux-angles-ronds",
-      "ticketUrl": "https://lepointdevente.com/billets/match-improvisation-bloc3",
-      "sources": [
-        "Lepointdevente Montréal",
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
-      "id": "866cc46d-26c5-4670-a797-25e3e53b9b90",
-      "eventId": "d182e1f1-1653-4483-8858-39a0519e39bd",
-      "slug": "celebration-le-meilleur-party-dansant-motown-pop-soul-funk-and-disco",
-      "title": "CÉLÉBRATION- Le meilleur party dansant Motown Pop Soul Funk & Disco",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 14,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "le-balcon",
-        "name": "Le Balcon",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/celebration-le-meilleur-party-dansant-motown-pop-soul-funk-and-disco",
-      "ticketUrl": "https://www.ticketmaster.ca/celebration-le-meilleur-party-dansant-motown-montreal-quebec-11-20-2026/event/310064F8089DE7FA",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "r-and-b",
-          "label": "R&B"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "80f849f0-986c-46f9-a4c2-a9b3d5c12544",
-      "eventId": "4ceafe8c-99a7-445b-8242-b69d3f767ad9",
-      "slug": "merou-et-satbotl-l-escogriffe",
-      "title": "Mérou et SATBOTL - L'Escogriffe",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T01:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "l-escogriffe",
-        "name": "L'Escogriffe",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/merou-et-satbotl-l-escogriffe",
-      "ticketUrl": "https://lepointdevente.com/billets/merouandstotl",
-      "sources": [
-        "Lepointdevente Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        }
-      ]
-    },
-    {
-      "id": "35b214fd-cb12-4a60-9881-95ddaf16a152",
-      "eventId": "58d8b1dd-921b-4d28-a7a8-b4721a2e2f7f",
-      "slug": "alice-doesn-t-live-here-anymore",
-      "title": "Alice Doesn't Live Here Anymore",
-      "category": "film",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T02:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 14,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "cinema-moderne",
-        "name": "Cinéma Moderne",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/alice-doesn-t-live-here-anymore",
-      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21236",
-      "sources": [
-        "Cinéma Moderne horaire"
-      ],
-      "tags": [
-        {
-          "kind": "presentation",
-          "tag": "voa",
-          "label": "VOA"
-        },
-        {
-          "kind": "provider",
-          "tag": "cinema-moderne-horaire",
-          "label": "Cinéma Moderne horaire"
-        }
-      ]
-    },
-    {
-      "id": "5d1a956f-3e85-4f02-ac75-dcd2846bb0ad",
-      "eventId": "72292415-c1cf-4b74-89e2-e45085dd2c87",
-      "slug": "basset-and-jojo-worthington-at-quai-des-brumes-montreal",
-      "title": "Basset & JoJo Worthington at Quai des Brumes | MONTREAL",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T02:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T04:30:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "le-quai-des-brumes",
-        "name": "Le Quai des Brumes",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/basset-and-jojo-worthington-at-quai-des-brumes-montreal",
-      "ticketUrl": "https://www.eventbrite.ca/e/basset-jojo-worthington-at-quai-des-brumes-montreal-tickets-1997045778683",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "indie",
-          "label": "Indie"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "c1841bbb-29cd-456f-9039-6a29a421673f",
-      "eventId": "4a59a561-d076-4d49-80e2-e9baa3e8a69b",
-      "slug": "down2techno-esprit-libre-kanatonik-trigalm",
-      "title": "Down2Techno: Esprit Libre, Kanatonik, Trigalm",
-      "category": "dj-party",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T03:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "le-red-room",
-        "name": "Le Red Room",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/down2techno-esprit-libre-kanatonik-trigalm",
-      "ticketUrl": "https://lepointdevente.com/billets/ds6261202001",
-      "sources": [
-        "Lepointdevente Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        }
-      ]
-    },
-    {
-      "id": "379b63bb-eba7-4f11-91e1-ef55fb55c830",
-      "eventId": "79e1a0f1-3651-4728-b07d-d6d86768e7e7",
-      "slug": "roots-and-riddim-wednesdays-cachemontreal-2026-09-23",
-      "title": "Roots & Riddim Wednesdays @cachemontreal",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T03:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T08:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "cache",
-        "name": "Caché",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/roots-and-riddim-wednesdays-cachemontreal-2026-09-23",
-      "ticketUrl": "https://www.eventbrite.ca/e/roots-riddim-wednesdays-cachemontreal-tickets-1357053998039",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "reggae",
-          "label": "Reggae"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "54b7fc7d-e427-40ef-900d-6d834639c0e9",
-      "eventId": "2196bde7-a81c-43ad-97c2-8b61cfdfe289",
-      "slug": "the-lion-s-den-open-mic",
-      "title": "The Lion's Den Open Mic",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-03T03:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-03T05:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-02",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "burgundy-lion",
-        "name": "Burgundy Lion",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/the-lion-s-den-open-mic",
-      "ticketUrl": "https://www.eventbrite.com/e/the-lions-den-open-mic-tickets-1979791441496",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
     {
       "id": "b7738435-216f-454f-acf0-6c0c392ae7cd",
       "eventId": "3fcb04fa-d27c-4759-9d4d-727e53d1456e",
@@ -4632,7 +2510,7 @@
       "status": "scheduled",
       "startsAt": "2026-12-04T00:00:00.000Z",
       "startTimeKnown": false,
-      "endsAt": "2026-12-21T04:00:00.000Z",
+      "endsAt": "2026-12-25T04:00:00.000Z",
       "doorsAt": null,
       "nightDate": "2026-12-03",
       "ageRestriction": null,
@@ -4671,7 +2549,7 @@
       "status": "scheduled",
       "startsAt": "2026-12-04T00:00:00.000Z",
       "startTimeKnown": false,
-      "endsAt": "2026-12-21T04:00:00.000Z",
+      "endsAt": "2026-12-25T04:00:00.000Z",
       "doorsAt": null,
       "nightDate": "2026-12-03",
       "ageRestriction": null,
@@ -4710,7 +2588,7 @@
       "status": "scheduled",
       "startsAt": "2026-12-04T00:00:00.000Z",
       "startTimeKnown": false,
-      "endsAt": "2026-12-21T04:00:00.000Z",
+      "endsAt": "2026-12-25T04:00:00.000Z",
       "doorsAt": null,
       "nightDate": "2026-12-03",
       "ageRestriction": null,
@@ -4749,7 +2627,7 @@
       "status": "scheduled",
       "startsAt": "2026-12-04T00:00:00.000Z",
       "startTimeKnown": false,
-      "endsAt": "2026-12-21T04:00:00.000Z",
+      "endsAt": "2026-12-25T04:00:00.000Z",
       "doorsAt": null,
       "nightDate": "2026-12-03",
       "ageRestriction": null,
@@ -12941,7 +10819,7 @@
       "id": "14d272ed-6840-454f-9199-627dba6ea457",
       "eventId": "82c40b51-d8b1-4160-a4fc-ff3f02d060a8",
       "slug": "milonga-dimanche-6-decembre",
-      "title": "Milonga dimanche 6 décembre",
+      "title": "Milonga dimanche 13 décembre",
       "category": "dj-party",
       "status": "scheduled",
       "startsAt": "2026-12-07T00:15:00.000Z",
@@ -14841,6 +12719,46 @@
       ]
     },
     {
+      "id": "8b54b6ca-34a5-4689-a3e5-2b3c17d99e09",
+      "eventId": "e098d9f7-7e8f-4d4e-b6e4-c1b5db9b0674",
+      "slug": "cerveaux-actifs",
+      "title": "Cerveaux actifs",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2026-12-08T15:15:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-08",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "bibliotheque-saul-bellow",
+        "name": "Bibliothèque Saul-Bellow",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/cerveaux-actifs",
+      "ticketUrl": "https://lepointdevente.com/billets/ev3261006001",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "2ce20025-33e5-4dfa-abda-0db231214564",
       "eventId": "d4acb860-3a3d-4902-8c9d-6e8c79ba8e54",
       "slug": "cafe-rencontre-des-personnes-ainees-2026-10-13",
@@ -14865,6 +12783,46 @@
       "ticketUrl": "https://lepointdevente.com/billets/ev3260908001",
       "sources": [
         "Lepointdevente Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "b5d528da-95e9-4361-81e8-d1a882ce4848",
+      "eventId": "3259eb70-7594-4a13-a609-75103e1a6f00",
+      "slug": "projet-chemises-ombres-reconquises-mere-phantoms",
+      "title": "Projet Chemises: ombres reconquises - Mere Phantoms",
+      "category": "art",
+      "status": "scheduled",
+      "startsAt": "2026-12-08T19:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-08",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "bibliotheque-l-octogone",
+        "name": "Bibliothèque L'Octogone",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/projet-chemises-ombres-reconquises-mere-phantoms",
+      "ticketUrl": "https://lepointdevente.com/billets/o98261110001",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
         {
@@ -15168,7 +13126,7 @@
       "eventId": "d592f163-d474-4c32-9de1-88a8961552e9",
       "slug": "montreal-vs-vegas",
       "title": "Montréal vs. Vegas",
-      "category": "music",
+      "category": "dj-party",
       "status": "scheduled",
       "startsAt": "2026-12-09T00:00:00.000Z",
       "startTimeKnown": true,
@@ -15425,7 +13383,7 @@
       "id": "5b7bcf37-b61f-411a-8130-5a7d310d1a3b",
       "eventId": "dcd41849-33db-4dde-bfaa-e6f322568208",
       "slug": "improv-the-rambunctious-the-match-november-17-6-30pm-aux-angles-ronds",
-      "title": "Improv The Rambunctious - Finals & Awards ! (December 8th - 6:30pm @Aux Angles Ronds)",
+      "title": "Improv The Rambunctious - Finals & Awards ! (December 15th - 6:30pm @Aux Angles Ronds)",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-09T00:00:00.000Z",
@@ -15718,6 +13676,46 @@
       ]
     },
     {
+      "id": "07f15f15-9e50-4a1a-969a-dd0075ff8926",
+      "eventId": "f32af26d-c704-47ee-80b8-cf7a19ee9737",
+      "slug": "les-mardis-voulevou-comedie",
+      "title": "Les Mardis Voulévou Comédie",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-09T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": "2026-12-09T00:00:00.000Z",
+      "nightDate": "2026-12-08",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cafe-gitana",
+        "name": "Café Gitana",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/les-mardis-voulevou-comedie",
+      "ticketUrl": "https://lepointdevente.com/billets/2y9261229001",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "086e1d54-a8f4-454c-956e-7c615e3863c4",
       "eventId": "8b97d619-6fff-455a-83a3-7b07d954c3b3",
       "slug": "les-mardis-de-l-humour-6-octobre",
@@ -15740,6 +13738,46 @@
       },
       "url": "https://montreal.hasthings.com/events/les-mardis-de-l-humour-6-octobre",
       "ticketUrl": "https://lepointdevente.com/billets/37s261005001",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "bf94ee66-9f39-483e-ae68-db341cafec4c",
+      "eventId": "3880e88f-b34f-4394-a56c-78d7058e29b1",
+      "slug": "les-soirees-d-humour-du-bar-en-haut",
+      "title": "Les Soirées d'humour du Bar en haut",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-09T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-08",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "le-trefle-verdun",
+        "name": "Le Trèfle verdun",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/les-soirees-d-humour-du-bar-en-haut",
+      "ticketUrl": "https://lepointdevente.com/billets/humourtrefle",
       "sources": [
         "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
@@ -16301,6 +14339,46 @@
       ]
     },
     {
+      "id": "a5b7e979-508b-451f-9b7c-7f1d59376da7",
+      "eventId": "0bd5b1db-feb4-4f52-b05a-78b317ce08d6",
+      "slug": "les-mardis-humour-voulevou-comedie-2026-12-08",
+      "title": "Les Mardis Humour Voulévou Comédie",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-09T00:00:00.000Z",
+      "startTimeKnown": false,
+      "endsAt": "2026-12-30T04:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-08",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cafe-gitana",
+        "name": "Café Gitana",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/les-mardis-humour-voulevou-comedie-2026-12-08",
+      "ticketUrl": "https://lepointdevente.com/billets/lesmardishumourvoulevoucomedie",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "07efda93-6761-40a6-9df5-e65e079f5360",
       "eventId": "86400f18-5d28-4f69-9a9f-f4e156c3c019",
       "slug": "les-entrevues-d-enquete-les-auditions-de-temoins-victimes",
@@ -16420,6 +14498,40 @@
       ]
     },
     {
+      "id": "8cd02e50-4850-48af-a146-6bb74fbea1bc",
+      "eventId": "73cf3b9b-8734-4178-8bae-9cf59e633708",
+      "slug": "soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes",
+      "title": "Soirée Live Jazz au Bootlegger - Moment Velour pour 2 ou 4 personnes",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-09T22:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-10T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-09",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "bootlegger-cocktail-bar",
+        "name": "Bootlegger cocktail bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes",
+      "ticketUrl": "https://www.eventbrite.ca/e/soiree-live-jazz-au-bootlegger-moment-velour-pour-2-ou-4-personnes-tickets-2000272907111",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "b015ae62-3b81-43ba-b597-8531dcca6b82",
       "eventId": "495c8b5f-e261-4176-94bf-1f57c61e036a",
       "slug": "camp-de-selection-2026-phenix-du-college-andre-grasset",
@@ -16530,6 +14642,40 @@
           "tag": "startups-and-small-business",
           "label": "Startups & Small Business"
         },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "f8ea1fe7-be0f-4367-afaa-9d6f6dd496e4",
+      "eventId": "cc3707dc-8aa3-4956-8b4a-42113a63d7dd",
+      "slug": "soiree-salsa-cours-and-social-2026-10-28",
+      "title": "Soiree Salsa - Cours & Social",
+      "category": "dj-party",
+      "status": "scheduled",
+      "startsAt": "2026-12-09T23:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-10T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-09",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "m-montreal",
+        "name": "M Montréal",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/soiree-salsa-cours-and-social-2026-10-28",
+      "ticketUrl": "https://www.eventbrite.ca/e/soiree-salsa-cours-social-tickets-1979115406457",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
         {
           "kind": "provider",
           "tag": "eventbrite",
@@ -16822,6 +14968,45 @@
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
           "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "48271323-d719-44f3-90e6-7c50f7e05147",
+      "eventId": "38ad5961-4958-4233-8b08-8d8a2f238345",
+      "slug": "soiree-d-humour-gratuite-a-rosemont-bar-la-petite-boite",
+      "title": "Soirée d'humour gratuite à Rosemont (Bar La Petite Boîte)",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-10T00:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-10T01:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-09",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "la-petite-boite",
+        "name": "La Petite Boîte",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/soiree-d-humour-gratuite-a-rosemont-bar-la-petite-boite",
+      "ticketUrl": "https://www.eventbrite.com/e/soiree-dhumour-gratuite-a-rosemont-bar-la-petite-boite-tickets-2004596141020",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
         }
       ]
     },
@@ -17685,7 +15870,7 @@
       "id": "2086d042-ddf8-4901-bb56-8404fe02799d",
       "eventId": "bd123b7c-98b1-4659-ade4-52ef8b07ae26",
       "slug": "impro-le-bloc-match-double-28-octobre-aux-angles-ronds",
-      "title": "Impro Le Bloc - Bleus + Jaunes (2 décembre @Aux Angles Ronds)",
+      "title": "Impro Le Bloc - Rouges + Verts (9 décembre @Aux Angles Ronds)",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-10T01:30:00.000Z",
@@ -18104,6 +16289,45 @@
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
           "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "795f05d3-3255-4a3e-ac87-7eccfbc8b28c",
+      "eventId": "3c2287c4-2e0e-41b0-80ca-01c28c9c64d8",
+      "slug": "narcy-yassin-album-launch-and-hang-out",
+      "title": "NARCY - YASSIN Album Launch and Hang Out",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-10T23:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-11T01:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-10",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "sample-listening-bar",
+        "name": "Sample Listening Bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/narcy-yassin-album-launch-and-hang-out",
+      "ticketUrl": "https://www.eventbrite.ca/e/narcy-yassin-album-launch-and-hang-out-tickets-2005797103130",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "hip-hop-rap",
+          "label": "Hip Hop / Rap"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
         }
       ]
     },
@@ -18940,6 +17164,45 @@
       ]
     },
     {
+      "id": "ca859199-cb73-4bb3-bad7-ec6530ae3050",
+      "eventId": "020822eb-679f-4bb3-8c25-920c3b36440d",
+      "slug": "comedie-dax-comedy",
+      "title": "Comédie DAX comedy",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-11T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-11T02:45:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-10",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "cafe-dax",
+        "name": "Café DAX",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/comedie-dax-comedy",
+      "ticketUrl": "https://www.eventbrite.ca/e/comedie-dax-comedy-tickets-2005572607658",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "f0519945-45e4-4420-a6c1-486f7d6bbcf2",
       "eventId": "65cfca8c-ebb2-4d06-b779-f9c4a645aa49",
       "slug": "dantes-paradise-farewell-party-with-hanks-dream-and-steeple",
@@ -19250,6 +17513,45 @@
       ]
     },
     {
+      "id": "13d6d3cf-b5ed-4d4f-b86b-2aa777e8d9de",
+      "eventId": "5502e22c-2927-4c16-9308-d1af71ced88d",
+      "slug": "sevin-minutes-in-heaven-2026-12-10",
+      "title": "Sevin Minutes In Heaven",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-11T02:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-11T05:59:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-10",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "stock-bar",
+        "name": "Stock bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/sevin-minutes-in-heaven-2026-12-10",
+      "ticketUrl": "https://www.eventbrite.com/e/sevin-minutes-in-heaven-tickets-2005829496018",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "alternative",
+          "label": "Alternative"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "1a795b27-9e19-423c-b445-fcd69880acf1",
       "eventId": "aa558ed9-eaa0-4114-9737-b0c8fe18b37d",
       "slug": "tetraterium",
@@ -19512,6 +17814,45 @@
           "kind": "provider",
           "tag": "eventbrite",
           "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "b4a20d78-52b6-4776-8a62-ce2c72a4eb24",
+      "eventId": "400f3c39-6a90-437a-8d40-385fa81eaa47",
+      "slug": "quebec-courts-metrages-dans-la-course",
+      "title": "Québec: Courts métrages dans la course",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-11T23:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-11",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/quebec-courts-metrages-dans-la-course",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21249",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "vosta",
+          "label": "VOSTA"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -24321,7 +22662,7 @@
       "eventId": "c4346db2-9adb-43a8-a353-dbc20efe7cea",
       "slug": "le-brunch-aux-folles-2026-10-04",
       "title": "Le brunch aux folles",
-      "category": "food-drink",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-13T18:00:00.000Z",
       "startTimeKnown": true,
@@ -24587,6 +22928,45 @@
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
           "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "41b1250d-3d7d-4433-afb2-8f54c526f4f6",
+      "eventId": "400f3c39-6a90-437a-8d40-385fa81eaa47",
+      "slug": "quebec-courts-metrages-dans-la-course",
+      "title": "Québec: Courts métrages dans la course",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-13T19:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-13",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/quebec-courts-metrages-dans-la-course",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21249",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "vosta",
+          "label": "VOSTA"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -25129,7 +23509,7 @@
       "eventId": "df87e5fc-6e6c-4791-82f0-d7fe20f76c6b",
       "slug": "dimanche-en-delire-2026-11-08",
       "title": "Dimanche en délire",
-      "category": "community",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-14T00:00:00.000Z",
       "startTimeKnown": true,
@@ -25274,6 +23654,40 @@
           "kind": "provider",
           "tag": "casa-del-popolo",
           "label": "Casa del Popolo"
+        }
+      ]
+    },
+    {
+      "id": "003ec8d4-7f8a-4526-8b29-595d32c77d5e",
+      "eventId": "82c40b51-d8b1-4160-a4fc-ff3f02d060a8",
+      "slug": "milonga-dimanche-6-decembre",
+      "title": "Milonga dimanche 13 décembre",
+      "category": "dj-party",
+      "status": "scheduled",
+      "startsAt": "2026-12-14T00:15:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-13",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "las-piernas-ecole-de-tango",
+        "name": "Las piernas école de tango",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/milonga-dimanche-6-decembre",
+      "ticketUrl": "https://lepointdevente.com/billets/80n261206001",
+      "sources": [
+        "Lepointdevente Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
         }
       ]
     },
@@ -25466,6 +23880,51 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "73e9cd72-eb23-49ef-b312-2389d311013d",
+      "eventId": "66ba5195-01a0-45ac-9ac0-29a684749bbe",
+      "slug": "concert-de-lancement-ikoum",
+      "title": "Concert De Lancement Ikoum",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-14T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": "2026-12-14T00:00:00.000Z",
+      "nightDate": "2026-12-13",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "le-ministere",
+        "name": "Le Ministère",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/concert-de-lancement-ikoum",
+      "ticketUrl": "https://lepointdevente.com/billets/mns261213001?lang=fr",
+      "sources": [
+        "Le Ministère",
+        "Lepointdevente Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "monde",
+          "label": "Monde"
+        },
+        {
+          "kind": "provider",
+          "tag": "le-ministere",
+          "label": "Le Ministère"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
         }
       ]
     },
@@ -26598,7 +25057,7 @@
       "startsAt": "2026-12-15T01:30:00.000Z",
       "startTimeKnown": true,
       "endsAt": null,
-      "doorsAt": null,
+      "doorsAt": "2026-12-15T00:00:00.000Z",
       "nightDate": "2026-12-14",
       "ageRestriction": null,
       "importance": 22,
@@ -26915,7 +25374,7 @@
       "id": "228e30de-3909-490f-aaa3-852eafbc3c37",
       "eventId": "dcd41849-33db-4dde-bfaa-e6f322568208",
       "slug": "improv-the-rambunctious-the-match-november-17-6-30pm-aux-angles-ronds",
-      "title": "Improv The Rambunctious - Finals & Awards ! (December 8th - 6:30pm @Aux Angles Ronds)",
+      "title": "Improv The Rambunctious - Finals & Awards ! (December 15th - 6:30pm @Aux Angles Ronds)",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-15T23:30:00.000Z",
@@ -27376,6 +25835,46 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "2fe56fd2-7b79-47b0-96a2-36ba6ec77ec8",
+      "eventId": "f32af26d-c704-47ee-80b8-cf7a19ee9737",
+      "slug": "les-mardis-voulevou-comedie",
+      "title": "Les Mardis Voulévou Comédie",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-16T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": "2026-12-16T00:00:00.000Z",
+      "nightDate": "2026-12-15",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cafe-gitana",
+        "name": "Café Gitana",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/les-mardis-voulevou-comedie",
+      "ticketUrl": "https://lepointdevente.com/billets/2y9261229001",
+      "sources": [
+        "Lepointdevente Montréal",
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -27921,6 +26420,45 @@
           "kind": "provider",
           "tag": "casa-del-popolo",
           "label": "Casa del Popolo"
+        }
+      ]
+    },
+    {
+      "id": "17485b70-3d5a-469f-ac44-47d2ba874513",
+      "eventId": "e8345439-72ea-4f28-b908-72c4b423344f",
+      "slug": "once-upon-a-time-in-harlem",
+      "title": "Once Upon a Time in Harlem",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-16T02:15:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-15",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/once-upon-a-time-in-harlem",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21240",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "voa",
+          "label": "VOA"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -32240,6 +30778,40 @@
       ]
     },
     {
+      "id": "acf0def2-dc59-41d9-9c30-18b500bd6533",
+      "eventId": "68dc6799-48be-4269-b53c-5a45e0a26d30",
+      "slug": "a-venir-2026-12-05",
+      "title": "A venir",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-19T03:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-19T08:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-18",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "club-electric-avenue",
+        "name": "Club Electric Avenue",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/a-venir-2026-12-05",
+      "ticketUrl": "https://www.eventbrite.ca/e/billets-a-venir-2005478896365",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "6a12c357-4cb9-407a-8976-ce1f99f41457",
       "eventId": "0eced013-5b2e-4074-93d2-e2274bbc371a",
       "slug": "oblee-montreal-the-ultimate-dirty-december-gbedu",
@@ -33275,45 +31847,6 @@
       ]
     },
     {
-      "id": "36de8f87-bd01-4855-81a3-dcb7303c928a",
-      "eventId": "e00aff6e-8f2a-4d85-9ccb-d21444eaf2c7",
-      "slug": "louis-julien-durso-un-soir-divin-chez-bozo",
-      "title": "Louis-Julien Durso ✦ Un soir divin Chez Bozo",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-19T22:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-19",
-      "ageRestriction": null,
-      "importance": 26,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "chez-bozo",
-        "name": "Chez Bozo",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/louis-julien-durso-un-soir-divin-chez-bozo",
-      "ticketUrl": "https://lepointdevente.com/billets/bzo261219001",
-      "sources": [
-        "Lepointdevente Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
       "id": "401a2656-29f4-4eb5-93f2-8b60bbd7cae5",
       "eventId": "92c2210a-dc5f-4eae-94e5-0894f78fe149",
       "slug": "louis-julien-durso-un-soir-divin-chez-bozo-supplementaire",
@@ -33546,6 +32079,45 @@
       ]
     },
     {
+      "id": "36de8f87-bd01-4855-81a3-dcb7303c928a",
+      "eventId": "e00aff6e-8f2a-4d85-9ccb-d21444eaf2c7",
+      "slug": "louis-julien-durso-un-soir-divin-chez-bozo",
+      "title": "Louis-Julien Durso ✦ Un soir divin Chez Bozo",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-20T00:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": "2026-12-19T22:00:00.000Z",
+      "nightDate": "2026-12-19",
+      "ageRestriction": null,
+      "importance": 26,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "chez-bozo",
+        "name": "Chez Bozo",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/louis-julien-durso-un-soir-divin-chez-bozo",
+      "ticketUrl": "https://lepointdevente.com/billets/bzo261219001",
+      "sources": [
+        "Lepointdevente Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "7f425871-36b3-44c9-8b0e-0e5afddcd654",
       "eventId": "2e9e2b02-ac4c-44db-b10e-86d8ab183f77",
       "slug": "une-place-libre",
@@ -33621,6 +32193,40 @@
           "kind": "provider",
           "tag": "eventbrite",
           "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "3f9bc10b-57c8-49b9-89a3-379517923cc1",
+      "eventId": "64346f39-9b86-406f-b385-13c6f31b7064",
+      "slug": "guitar-concert",
+      "title": "Guitar Concert",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-20T00:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-19",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "lakeshore-trinity-united-church",
+        "name": "Lakeshore Trinity United Church",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/guitar-concert",
+      "ticketUrl": "https://lepointdevente.com/billets/guitar-concerto",
+      "sources": [
+        "Lepointdevente Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
         }
       ]
     },
@@ -33702,7 +32308,7 @@
       "eventId": "171b75a5-8920-4ac3-ae7e-3f61553df493",
       "slug": "merry-cats-draglesque",
       "title": "Merry Cats Draglesque",
-      "category": "dj-party",
+      "category": "community",
       "status": "scheduled",
       "startsAt": "2026-12-20T00:15:00.000Z",
       "startTimeKnown": true,
@@ -35653,6 +34259,45 @@
       ]
     },
     {
+      "id": "5b089ba4-bc32-449d-9544-55c5c43549e3",
+      "eventId": "e58b912a-aea3-4795-ab94-f035d54d12f8",
+      "slug": "the-store",
+      "title": "The Store",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-20T22:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-20",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/the-store",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21248",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "voa",
+          "label": "VOA"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
+        }
+      ]
+    },
+    {
       "id": "1f8d51af-8df1-48c8-8639-8fb122c0a4fd",
       "eventId": "9089b00d-b196-4c11-80da-6210188e6ff8",
       "slug": "stevie-wonder-hifi-listening-session",
@@ -35934,50 +34579,6 @@
       ]
     },
     {
-      "id": "b8058254-c0d2-4d5f-807e-46802df478e2",
-      "eventId": "5c182d0c-1150-41a8-b9bc-20d898864121",
-      "slug": "christian-mukuna",
-      "title": "Christian Mukuna",
-      "category": "music",
-      "status": "scheduled",
-      "startsAt": "2026-12-21T00:30:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-20",
-      "ageRestriction": null,
-      "importance": 45,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "l-olympia",
-        "name": "L'Olympia",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/christian-mukuna",
-      "ticketUrl": "https://www.ticketmaster.ca/christian-mukuna-montreal-quebec-12-20-2026/event/3100639A9B515198",
-      "sources": [
-        "Ticketmaster Discovery — Montréal"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "pop",
-          "label": "Pop"
-        },
-        {
-          "kind": "genre",
-          "tag": "rock",
-          "label": "Rock"
-        },
-        {
-          "kind": "provider",
-          "tag": "ticketmaster-discovery-montreal",
-          "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
       "id": "a9cb5aa3-3d5c-4831-be87-d0a568515550",
       "eventId": "e2efdc71-7a7b-4f78-b2b3-ca0c92702be2",
       "slug": "blast-of-silence",
@@ -36026,7 +34627,7 @@
       "startsAt": "2026-12-21T01:00:00.000Z",
       "startTimeKnown": true,
       "endsAt": null,
-      "doorsAt": null,
+      "doorsAt": "2026-12-21T00:00:00.000Z",
       "nightDate": "2026-12-20",
       "ageRestriction": null,
       "importance": 26,
@@ -36329,6 +34930,45 @@
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
           "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "34fc834d-e68b-4fc6-90c2-e043037aed3a",
+      "eventId": "2fb6faef-a098-4d9b-b219-d756986384b4",
+      "slug": "priere-pour-une-mitaine-perdue",
+      "title": "Prière pour une mitaine perdue",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-21T23:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-21",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/priere-pour-une-mitaine-perdue",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=10098",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "vosta-q-and-a",
+          "label": "VOSTA + Q&A"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -37411,6 +36051,7 @@
       "url": "https://montreal.hasthings.com/events/les-mardis-humour-voulevou-comedie-2026-12-08",
       "ticketUrl": "https://lepointdevente.com/billets/lesmardishumourvoulevoucomedie",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
@@ -37539,6 +36180,7 @@
       "url": "https://montreal.hasthings.com/events/a-holiday-episode",
       "ticketUrl": "https://lepointdevente.com/billets/a-holiday-episode15122026",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
@@ -37578,6 +36220,7 @@
       "url": "https://montreal.hasthings.com/events/wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-english",
       "ticketUrl": "https://lepointdevente.com/billets/61z261021001",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
@@ -37667,6 +36310,45 @@
       ]
     },
     {
+      "id": "af0fdd93-6929-42c4-886c-fc2f493bd0cb",
+      "eventId": "c9b6bcb9-5664-4993-97ea-553f9e991aa8",
+      "slug": "little-women",
+      "title": "Little Women",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-24T01:45:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-23",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/little-women",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21250",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "vostf",
+          "label": "VOSTF"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
+        }
+      ]
+    },
+    {
       "id": "ccffc908-1b41-4c9a-80c0-0d2640185738",
       "eventId": "9c8990fd-aee5-42f5-94c7-77e2fa3fe157",
       "slug": "tracy-trash-s-greatest-tits",
@@ -37679,9 +36361,9 @@
       "doorsAt": null,
       "nightDate": "2026-12-23",
       "ageRestriction": null,
-      "importance": 10,
+      "importance": 22,
       "outdoors": false,
-      "confidence": "single-source",
+      "confidence": "confirmed",
       "venue": {
         "slug": "cabaret-mado",
         "name": "Cabaret Mado",
@@ -37690,9 +36372,15 @@
       "url": "https://montreal.hasthings.com/events/tracy-trash-s-greatest-tits",
       "ticketUrl": "https://lepointdevente.com/billets/23decembre2026greateast",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
         {
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
@@ -37713,9 +36401,9 @@
       "doorsAt": null,
       "nightDate": "2026-12-23",
       "ageRestriction": null,
-      "importance": 10,
+      "importance": 22,
       "outdoors": false,
-      "confidence": "single-source",
+      "confidence": "confirmed",
       "venue": {
         "slug": "le-red-room",
         "name": "Le Red Room",
@@ -37724,9 +36412,15 @@
       "url": "https://montreal.hasthings.com/events/down2techno-ch%C3%B8an-ford-fiesta-kris-tin",
       "ticketUrl": "https://lepointdevente.com/billets/ds6261223001",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
         {
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
@@ -37747,9 +36441,9 @@
       "doorsAt": null,
       "nightDate": "2026-12-24",
       "ageRestriction": null,
-      "importance": 10,
+      "importance": 22,
       "outdoors": false,
-      "confidence": "single-source",
+      "confidence": "confirmed",
       "venue": {
         "slug": "shmb",
         "name": "SHMB",
@@ -37758,9 +36452,15 @@
       "url": "https://montreal.hasthings.com/events/concert-et-messe-de-la-veille-de-noel",
       "ticketUrl": "https://lepointdevente.com/billets/concert-et-messe-de-la-nuit-de-noel",
       "sources": [
+        "Lepointdevente Montréal",
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
         {
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
@@ -37881,6 +36581,40 @@
       ]
     },
     {
+      "id": "ec4bf56f-4cca-492d-8d37-a8b64941f8c2",
+      "eventId": "a2e51207-dcb4-4947-9a77-11f2197e7f06",
+      "slug": "blaise-labamba",
+      "title": "Blaise Labamba",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-26T02:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-25",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "club-balattou",
+        "name": "Club Balattou",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/blaise-labamba",
+      "ticketUrl": "https://lepointdevente.com/billets/pna261225001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "e4dcb91b-3a64-45e1-b1f7-19030de13171",
       "eventId": "ff3ccf1b-93aa-4c51-a4d4-648c81b2dc92",
       "slug": "yuletide-holiday-party",
@@ -37916,6 +36650,45 @@
           "kind": "provider",
           "tag": "eventbrite",
           "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "6b5055f5-dddd-4bba-a870-c8946abaf460",
+      "eventId": "c9b6bcb9-5664-4993-97ea-553f9e991aa8",
+      "slug": "little-women",
+      "title": "Little Women",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-26T18:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-26",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/little-women",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21250",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "vostf",
+          "label": "VOSTF"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -37966,6 +36739,45 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "601b42a9-1cb9-477e-af72-2381361439fa",
+      "eventId": "e58b912a-aea3-4795-ab94-f035d54d12f8",
+      "slug": "the-store",
+      "title": "The Store",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2026-12-26T21:15:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-26",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cinema-moderne",
+        "name": "Cinéma Moderne",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/the-store",
+      "ticketUrl": "https://cinemamoderne.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=21248",
+      "sources": [
+        "Cinéma Moderne horaire"
+      ],
+      "tags": [
+        {
+          "kind": "presentation",
+          "tag": "voa",
+          "label": "VOA"
+        },
+        {
+          "kind": "provider",
+          "tag": "cinema-moderne-horaire",
+          "label": "Cinéma Moderne horaire"
         }
       ]
     },
@@ -38140,7 +36952,7 @@
       "eventId": "43c273b7-a83e-4e45-ae96-c1401ba83904",
       "slug": "scram-2026-la-revue-de-fin-d-annee",
       "title": "SCRAM 2026 - La Revue de fin d'année",
-      "category": "film",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-27T01:00:00.000Z",
       "startTimeKnown": true,
@@ -38545,6 +37357,74 @@
       ]
     },
     {
+      "id": "765770af-0080-4654-9e4e-baef650d83aa",
+      "eventId": "564d4579-3d9c-4403-bb80-630ffdc010c7",
+      "slug": "team-salsa-sextet-2026-12-26",
+      "title": "Team Salsa Sextet",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-27T02:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-26",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "club-balattou",
+        "name": "Club Balattou",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/team-salsa-sextet-2026-12-26",
+      "ticketUrl": "https://lepointdevente.com/billets/pna261226001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "6ea84b28-288e-483e-8ebb-90ced206d4e9",
+      "eventId": "68dc6799-48be-4269-b53c-5a45e0a26d30",
+      "slug": "a-venir-2026-12-05",
+      "title": "A venir",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-27T03:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-27T08:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-26",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "club-electric-avenue",
+        "name": "Club Electric Avenue",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/a-venir-2026-12-05",
+      "ticketUrl": "https://www.eventbrite.ca/e/billets-a-venir-2005478896365",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "ce9c79f5-8669-4184-a337-f535aaa5e518",
       "eventId": "5c473699-0245-4f80-9111-4acb76bd194c",
       "slug": "all-white-party-2026",
@@ -38697,6 +37577,40 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "2f2f9143-f8a0-4744-a85d-d8713b4ece33",
+      "eventId": "0fbfe835-7c9a-4e9d-a196-4dd6bf26e0a3",
+      "slug": "souvenirs-de-noel-duo-odei-et-marc-antoine-avec-mathieu-gaulin-et-etienne-genier",
+      "title": "SOUVENIRS DE NOËL - Duo Odéi et Marc-Antoine, avec Mathieu Gaulin et Étienne Génier",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-27T18:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-27",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "cabaret-lion-d-or",
+        "name": "Cabaret Lion d'Or",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/souvenirs-de-noel-duo-odei-et-marc-antoine-avec-mathieu-gaulin-et-etienne-genier",
+      "ticketUrl": "https://lepointdevente.com/billets/clo261227002",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -38959,7 +37873,7 @@
       "eventId": "df87e5fc-6e6c-4791-82f0-d7fe20f76c6b",
       "slug": "dimanche-en-delire-2026-11-08",
       "title": "Dimanche en délire",
-      "category": "community",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-28T00:00:00.000Z",
       "startTimeKnown": true,
@@ -39042,7 +37956,7 @@
       "eventId": "2d1de609-2a8f-44ff-b09f-5bcd89d78d49",
       "slug": "la-revue-humoristique-du-lion-d-or",
       "title": "La revue humoristique du Lion d'Or",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-28T01:00:00.000Z",
       "startTimeKnown": true,
@@ -39395,7 +38309,7 @@
       "eventId": "2d1de609-2a8f-44ff-b09f-5bcd89d78d49",
       "slug": "la-revue-humoristique-du-lion-d-or",
       "title": "La revue humoristique du Lion d'Or",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-29T01:00:00.000Z",
       "startTimeKnown": true,
@@ -39832,6 +38746,45 @@
       ]
     },
     {
+      "id": "d277b86c-ebe4-463e-ab92-2665ca263a8f",
+      "eventId": "f32af26d-c704-47ee-80b8-cf7a19ee9737",
+      "slug": "les-mardis-voulevou-comedie",
+      "title": "Les Mardis Voulévou Comédie",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-30T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-29",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "cafe-gitana",
+        "name": "Café Gitana",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/les-mardis-voulevou-comedie",
+      "ticketUrl": "https://lepointdevente.com/billets/2y9261229001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "3707f224-11ef-4041-8d22-4fd9a04454ba",
       "eventId": "7112f527-5666-4f5c-ba35-11fde645e6ef",
       "slug": "boogie-wonder-band",
@@ -39904,7 +38857,7 @@
       "eventId": "2d1de609-2a8f-44ff-b09f-5bcd89d78d49",
       "slug": "la-revue-humoristique-du-lion-d-or",
       "title": "La revue humoristique du Lion d'Or",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-30T01:00:00.000Z",
       "startTimeKnown": true,
@@ -40037,45 +38990,6 @@
           "kind": "provider",
           "tag": "eventbrite",
           "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "f72fc31a-0d7c-4221-8ddf-fa1ddec33e74",
-      "eventId": "0bd5b1db-feb4-4f52-b05a-78b317ce08d6",
-      "slug": "les-mardis-humour-voulevou-comedie-2026-12-08",
-      "title": "Les Mardis Humour Voulévou Comédie",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2026-12-30T00:00:00.000Z",
-      "startTimeKnown": false,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2026-12-29",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "cafe-gitana",
-        "name": "Café Gitana",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/les-mardis-humour-voulevou-comedie-2026-12-08",
-      "ticketUrl": "https://lepointdevente.com/billets/lesmardishumourvoulevoucomedie",
-      "sources": [
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -40839,11 +39753,50 @@
       ]
     },
     {
+      "id": "d9e07c62-864b-43a7-9695-02a1faeeb8d5",
+      "eventId": "a1533136-a979-42c5-a85e-dd786c3f4071",
+      "slug": "new-year-s-eve-live-english-stand-up-comedy-show-9-30pm-11-00pm",
+      "title": "New Year's Eve - Live English Stand Up Comedy Show ( 7:30pm - 9pm )",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T00:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-01T02:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "montreal-comedy-club-at-deli-planet-inside-central-station",
+        "name": "MONTREAL COMEDY CLUB AT Deli Planet ( INSIDE CENTRAL STATION )",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/new-year-s-eve-live-english-stand-up-comedy-show-9-30pm-11-00pm",
+      "ticketUrl": "https://www.eventbrite.ca/e/new-years-eve-live-english-stand-up-comedy-show-730pm-9pm-tickets-2003861088458",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "4652f6a1-0f88-41e6-87a5-8fe21ba477a3",
       "eventId": "be3dfdea-c33f-44ea-bfe5-322eef6cbb4d",
       "slug": "new-years-party",
       "title": "Fête du nouvel an!",
-      "category": "community",
+      "category": "dj-party",
       "status": "scheduled",
       "startsAt": "2027-01-01T01:00:00.000Z",
       "startTimeKnown": true,
@@ -41311,6 +40264,40 @@
       ]
     },
     {
+      "id": "578f1702-d67d-404b-bf49-2cb7cb316d40",
+      "eventId": "84f5d9b4-3ba3-47d1-a526-789ed6d5beda",
+      "slug": "party-du-jour-de-l-an",
+      "title": "Party Du Jour De L'an",
+      "category": "other",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T02:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "stock-bar",
+        "name": "Stock bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/party-du-jour-de-l-an",
+      "ticketUrl": "https://lepointdevente.com/billets/4dm261202001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "9dacc1fd-ff39-4667-aa1a-80cf172d6448",
       "eventId": "a035c8b6-3302-45f9-aab7-1945eef9cd92",
       "slug": "party-du-nouvel-an-2027",
@@ -41387,7 +40374,7 @@
       "id": "1b19759f-95e7-4d10-9635-0be822daa595",
       "eventId": "a1533136-a979-42c5-a85e-dd786c3f4071",
       "slug": "new-year-s-eve-live-english-stand-up-comedy-show-9-30pm-11-00pm",
-      "title": "New Year's Eve - Live English Stand Up Comedy Show ( 9:30pm - 11:00pm )",
+      "title": "New Year's Eve - Live English Stand Up Comedy Show ( 7:30pm - 9pm )",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-01T02:30:00.000Z",
@@ -41405,7 +40392,7 @@
         "neighbourhood": null
       },
       "url": "https://montreal.hasthings.com/events/new-year-s-eve-live-english-stand-up-comedy-show-9-30pm-11-00pm",
-      "ticketUrl": "https://www.eventbrite.ca/e/new-years-eve-live-english-stand-up-comedy-show-930pm-1100pm-tickets-2003857270037",
+      "ticketUrl": "https://www.eventbrite.ca/e/new-years-eve-live-english-stand-up-comedy-show-730pm-9pm-tickets-2003861088458",
       "sources": [
         "Eventbrite — Montréal directory"
       ],
@@ -41636,6 +40623,40 @@
       ]
     },
     {
+      "id": "6b28f483-f88b-4ce8-abda-20c27bae0fbd",
+      "eventId": "216cf356-30a4-4727-bc54-b72f0ef369e9",
+      "slug": "le-decompte-du-31-au-powpow-avec-dj-gorille",
+      "title": "Le décompte du 31 au PowPow avec DJ Gorille",
+      "category": "dj-party",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T03:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "bar-pow-pow",
+        "name": "Bar POW POW",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/le-decompte-du-31-au-powpow-avec-dj-gorille",
+      "ticketUrl": "https://lepointdevente.com/billets/fg5261130001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "27a3a076-4319-4d1f-b5af-e879d8064785",
       "eventId": "7e1314fd-74f7-4c7f-9011-2f6cc1f5633f",
       "slug": "midnight-oasis-montreal-2027-montreal-ultimate-new-years-eve-extravaganza",
@@ -41843,6 +40864,40 @@
       },
       "url": "https://montreal.hasthings.com/events/la-betise-party-du-nouvel-an-2027",
       "ticketUrl": "https://www.eventbrite.ca/e/la-betise-party-du-nouvel-an-2027-tickets-2005736648308",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "c627d048-246b-4f61-858d-c3a2030b034a",
+      "eventId": "cee95e7c-d7f2-415f-8f11-1a6e4a91b2f9",
+      "slug": "the-big-bollywood-nye-party-montreal",
+      "title": "The Big Bollywood NYE Party · Montréal",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T04:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-01T08:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": "18+",
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "collectif-mtl",
+        "name": "Collectif MTL",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/the-big-bollywood-nye-party-montreal",
+      "ticketUrl": "https://www.eventbrite.ca/e/the-big-bollywood-nye-party-montreal-tickets-2005653518665",
       "sources": [
         "Eventbrite — Montréal directory"
       ],
@@ -42611,7 +41666,7 @@
       "eventId": "df87e5fc-6e6c-4791-82f0-d7fe20f76c6b",
       "slug": "dimanche-en-delire-2026-11-08",
       "title": "Dimanche en délire",
-      "category": "community",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-04T00:00:00.000Z",
       "startTimeKnown": true,
@@ -42691,6 +41746,40 @@
       ]
     },
     {
+      "id": "4b93e603-a393-40d5-a03c-d467e49a69fe",
+      "eventId": "1aa24936-5880-4c5b-b6a1-5918862aedb0",
+      "slug": "guynard-and-the-new-formule-2027-01-03",
+      "title": "Guynard And The New Formule",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2027-01-04T02:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-03",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "club-balattou",
+        "name": "Club Balattou",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/guynard-and-the-new-formule-2027-01-03",
+      "ticketUrl": "https://lepointdevente.com/billets/pna270103001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "13919dd7-f83a-48c1-be45-2f6273369bbe",
       "eventId": "21a71621-b380-438d-8985-67ae72947d04",
       "slug": "sunday-night-improv",
@@ -42731,45 +41820,6 @@
           "kind": "provider",
           "tag": "theatre-sainte-catherine",
           "label": "Théâtre Sainte-Catherine"
-        }
-      ]
-    },
-    {
-      "id": "13cdd6bf-d298-4126-a188-ea6fe29a3be7",
-      "eventId": "96d09820-5873-43ec-bd84-db95453b9c9a",
-      "slug": "atelier-de-dessin-2026-10-05",
-      "title": "Atelier de dessin",
-      "category": "art",
-      "status": "scheduled",
-      "startsAt": "2027-01-04T18:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2027-01-04",
-      "ageRestriction": null,
-      "importance": 22,
-      "outdoors": false,
-      "confidence": "confirmed",
-      "venue": {
-        "slug": "bibliotheque-de-saint-pierre",
-        "name": "Bibliothèque de Saint-Pierre",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/atelier-de-dessin-2026-10-05",
-      "ticketUrl": "https://lepointdevente.com/billets/ev3260914001",
-      "sources": [
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
-        },
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -42977,6 +42027,45 @@
         "Lepointdevente Montréal (weeks 4-6)"
       ],
       "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "33ebe322-04f2-403d-ad86-3778bc347016",
+      "eventId": "96d09820-5873-43ec-bd84-db95453b9c9a",
+      "slug": "atelier-de-dessin-2026-10-05",
+      "title": "Atelier de dessin",
+      "category": "art",
+      "status": "scheduled",
+      "startsAt": "2027-01-05T00:00:00.000Z",
+      "startTimeKnown": false,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-04",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "bibliotheque-de-saint-pierre",
+        "name": "Bibliothèque de Saint-Pierre",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/atelier-de-dessin-2026-10-05",
+      "ticketUrl": "https://lepointdevente.com/billets/ev3260914001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
         {
           "kind": "provider",
           "tag": "lepointdevente-montreal-weeks-4-6",
@@ -43422,40 +42511,6 @@
       ]
     },
     {
-      "id": "fd34b257-7dad-4e6b-8949-30ffd11b133f",
-      "eventId": "702338a8-ef5a-401a-9761-4c947c556c4d",
-      "slug": "fmc-arts-et-psychiatrie",
-      "title": "FMC - Arts et psychiatrie",
-      "category": "theatre",
-      "status": "scheduled",
-      "startsAt": "2027-01-07T14:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": null,
-      "doorsAt": null,
-      "nightDate": "2027-01-07",
-      "ageRestriction": null,
-      "importance": 14,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "crchum-amphitheatre-r-05-212a-pavillon-r",
-        "name": "CRCHUM amphithéâtre R.05.212A (pavillon R)",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/fmc-arts-et-psychiatrie",
-      "ticketUrl": "https://lepointdevente.com/billets/nqc270107001",
-      "sources": [
-        "Lepointdevente Montréal (weeks 4-6)"
-      ],
-      "tags": [
-        {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
-        }
-      ]
-    },
-    {
       "id": "fd503450-5138-41f4-b248-2bd3cd9f164b",
       "eventId": "857b9e4c-5099-40ce-b488-df19417a8b9b",
       "slug": "projection-speciale-desole-pardon-je-m-excuse",
@@ -43563,6 +42618,45 @@
       ]
     },
     {
+      "id": "72dc32a1-f94c-45d2-b2b0-6611fdf9b146",
+      "eventId": "616e563e-337f-4a6b-8132-7247abb6bb1d",
+      "slug": "tuesday-night-comedy-at-the-world-famous-pub",
+      "title": "Tuesday Night Comedy At The World Famous Pub",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-08T00:55:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-08T02:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2027-01-07",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "1428-rue-bishop",
+        "name": "1428 Rue Bishop",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/tuesday-night-comedy-at-the-world-famous-pub",
+      "ticketUrl": "https://www.eventbrite.ca/e/tuesday-night-comedy-at-the-world-famous-pub-tickets-2001154707600",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "2fb8ecb1-9b7e-479b-afc4-36465b071f64",
       "eventId": "f8a01b5b-5521-437b-bffd-207a3755f266",
       "slug": "dom-babin",
@@ -43647,17 +42741,17 @@
       ]
     },
     {
-      "id": "8c8b9dc5-41e6-4563-bc7c-3b080b46a02b",
+      "id": "65b44935-af9c-49fc-b0c9-09d6b01b9a84",
       "eventId": "702338a8-ef5a-401a-9761-4c947c556c4d",
       "slug": "fmc-arts-et-psychiatrie",
       "title": "FMC - Arts et psychiatrie",
       "category": "theatre",
       "status": "scheduled",
-      "startsAt": "2027-01-08T14:00:00.000Z",
-      "startTimeKnown": true,
+      "startsAt": "2027-01-08T00:00:00.000Z",
+      "startTimeKnown": false,
       "endsAt": null,
       "doorsAt": null,
-      "nightDate": "2027-01-08",
+      "nightDate": "2027-01-07",
       "ageRestriction": null,
       "importance": 14,
       "outdoors": false,
@@ -44289,6 +43383,40 @@
       ]
     },
     {
+      "id": "4e1814e0-e71a-4fe5-85f0-040894f2c2b3",
+      "eventId": "702338a8-ef5a-401a-9761-4c947c556c4d",
+      "slug": "fmc-arts-et-psychiatrie",
+      "title": "FMC - Arts et psychiatrie",
+      "category": "theatre",
+      "status": "scheduled",
+      "startsAt": "2027-01-09T00:00:00.000Z",
+      "startTimeKnown": false,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-08",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "crchum-amphitheatre-r-05-212a-pavillon-r",
+        "name": "CRCHUM amphithéâtre R.05.212A (pavillon R)",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/fmc-arts-et-psychiatrie",
+      "ticketUrl": "https://lepointdevente.com/billets/nqc270107001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "2430e7d1-d683-4391-bd35-c58c6bd8a154",
       "eventId": "db38c612-5a84-4124-978d-91ea406baca0",
       "slug": "hommage-a-raymond-levesque-2027-01-09",
@@ -44853,6 +43981,40 @@
       ]
     },
     {
+      "id": "45143caa-8dd9-4230-a66d-99419c429a4b",
+      "eventId": "4b461254-2f61-4f65-a353-c190494bb69a",
+      "slug": "party-80e-anniversaire-de-stephen-barry-with-the-stephen-barry-band-and-special",
+      "title": "PARTY 80e ANNIVERSAIRE de STEPHEN BARRY With The STEPHEN BARRY BAND and SPECIAL GUESTS",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2027-01-10T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-09",
+      "ageRestriction": "18+",
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "la-sala-rossa",
+        "name": "La Sala Rossa",
+        "neighbourhood": "Mile End"
+      },
+      "url": "https://montreal.hasthings.com/events/party-80e-anniversaire-de-stephen-barry-with-the-stephen-barry-band-and-special",
+      "ticketUrl": "https://www.venuepilot.co/en/events/189723/orders/new",
+      "sources": [
+        "Casa del Popolo listings"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "casa-del-popolo",
+          "label": "Casa del Popolo"
+        }
+      ]
+    },
+    {
       "id": "fc3cb8a7-453c-46e0-bcc7-3222d4ba1c99",
       "eventId": "995f06cf-b17f-41c9-b067-dc1c03717214",
       "slug": "queen-of-soul-motown-disco-michelle-sweeney",
@@ -45092,7 +44254,7 @@
       "eventId": "df87e5fc-6e6c-4791-82f0-d7fe20f76c6b",
       "slug": "dimanche-en-delire-2026-11-08",
       "title": "Dimanche en délire",
-      "category": "community",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-11T00:00:00.000Z",
       "startTimeKnown": true,
@@ -45131,7 +44293,7 @@
       "eventId": "9852bdae-3c37-4c5d-9a30-5cc6f68e958b",
       "slug": "pianissimo-ariane-racicot-and-felix-stussi",
       "title": "PIANISSIMO: Ariane Racicot & Félix Stüssi",
-      "category": "music",
+      "category": "art",
       "status": "scheduled",
       "startsAt": "2027-01-11T00:00:00.000Z",
       "startTimeKnown": true,
@@ -45165,7 +44327,7 @@
       "eventId": "f91f7bbc-c148-428d-adce-7a87a4987bf5",
       "slug": "lim-passe-de-saison-2026-2027-2026-10-04",
       "title": "LIM - Passe de saison 2026-2027",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-11T01:00:00.000Z",
       "startTimeKnown": true,
@@ -45273,41 +44435,41 @@
       ]
     },
     {
-      "id": "1700c141-3bf3-48c0-a1cb-dc4cdfe3c3fc",
-      "eventId": "96d09820-5873-43ec-bd84-db95453b9c9a",
-      "slug": "atelier-de-dessin-2026-10-05",
-      "title": "Atelier de dessin",
-      "category": "art",
+      "id": "e37bf790-06bb-4c16-ae4a-1b727dd2be14",
+      "eventId": "74feeea3-5312-43f6-8436-ee8c104de190",
+      "slug": "la-senegalaise",
+      "title": "La Sénégalaise",
+      "category": "music",
       "status": "scheduled",
-      "startsAt": "2027-01-11T18:00:00.000Z",
+      "startsAt": "2027-01-11T15:00:00.000Z",
       "startTimeKnown": true,
-      "endsAt": null,
+      "endsAt": "2027-01-11T17:00:00.000Z",
       "doorsAt": null,
       "nightDate": "2027-01-11",
       "ageRestriction": null,
-      "importance": 22,
+      "importance": 10,
       "outdoors": false,
-      "confidence": "confirmed",
+      "confidence": "single-source",
       "venue": {
-        "slug": "bibliotheque-de-saint-pierre",
-        "name": "Bibliothèque de Saint-Pierre",
+        "slug": "d-thruth-resto-lounge",
+        "name": "D'THRUTH Resto Lounge",
         "neighbourhood": null
       },
-      "url": "https://montreal.hasthings.com/events/atelier-de-dessin-2026-10-05",
-      "ticketUrl": "https://lepointdevente.com/billets/ev3260914001",
+      "url": "https://montreal.hasthings.com/events/la-senegalaise",
+      "ticketUrl": "https://www.eventbrite.com/e/la-senegalaise-tickets-2005828327523",
       "sources": [
-        "Lepointdevente Montréal (weeks 4-6)"
+        "Eventbrite — Montréal directory"
       ],
       "tags": [
         {
-          "kind": "provider",
-          "tag": "lepointdevente-montreal",
-          "label": "Lepointdevente Montréal"
+          "kind": "genre",
+          "tag": "alternative",
+          "label": "Alternative"
         },
         {
           "kind": "provider",
-          "tag": "lepointdevente-montreal-weeks-4-6",
-          "label": "Lepointdevente Montréal (weeks 4-6)"
+          "tag": "eventbrite",
+          "label": "Eventbrite"
         }
       ]
     },
@@ -45484,6 +44646,45 @@
           "kind": "provider",
           "tag": "theatre-sainte-catherine",
           "label": "Théâtre Sainte-Catherine"
+        }
+      ]
+    },
+    {
+      "id": "9e26713a-46e7-45ba-a099-9e53303d4a47",
+      "eventId": "96d09820-5873-43ec-bd84-db95453b9c9a",
+      "slug": "atelier-de-dessin-2026-10-05",
+      "title": "Atelier de dessin",
+      "category": "art",
+      "status": "scheduled",
+      "startsAt": "2027-01-12T00:00:00.000Z",
+      "startTimeKnown": false,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-11",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "bibliotheque-de-saint-pierre",
+        "name": "Bibliothèque de Saint-Pierre",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/atelier-de-dessin-2026-10-05",
+      "ticketUrl": "https://lepointdevente.com/billets/ev3260914001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -45694,6 +44895,108 @@
       ]
     },
     {
+      "id": "aed09d6a-2075-44ce-9029-3978137fedaa",
+      "eventId": "8fa679fb-619d-4752-9e08-c2ac8ec9dbbf",
+      "slug": "cercle-de-tricot",
+      "title": "Cercle de tricot",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2027-01-13T18:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "bibliotheque-saul-bellow",
+        "name": "Bibliothèque Saul-Bellow",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/cercle-de-tricot",
+      "ticketUrl": "https://lepointdevente.com/billets/ev3270113001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "ae406bb8-49ce-45c9-80d3-d4e659c372d3",
+      "eventId": "6aacce02-b29e-47f4-8e5e-284066bfdb8c",
+      "slug": "montreal-ma-belle-xiaodan-he",
+      "title": "Montréal, ma belle - Xiaodan He",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2027-01-13T18:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "maison-culturelle-et-communautaire-de-montreal-nord-mcc",
+        "name": "Maison Culturelle et Communautaire de Montréal-Nord (MCC)",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/montreal-ma-belle-xiaodan-he",
+      "ticketUrl": "https://lepointdevente.com/billets/8zy270113002",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "1d8785b0-dddc-4e4d-ad0f-12cec64fae4d",
+      "eventId": "562bc671-f987-4cc8-bc77-5eebc1ab47f2",
+      "slug": "chablis-vs-sancerre",
+      "title": "Chablis vs Sancerre",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2027-01-13T23:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "annette-bar-a-vin",
+        "name": "Annette bar à vin",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/chablis-vs-sancerre",
+      "ticketUrl": "https://lepointdevente.com/billets/petitchablis",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "4505bd5d-4140-4254-8618-83d36d541020",
       "eventId": "400f9c2d-5691-4a1d-8327-6a69fe63edcd",
       "slug": "laval-rocket-vs-belleville-senators",
@@ -45788,6 +45091,40 @@
       ]
     },
     {
+      "id": "e96dffe7-a68a-4f64-a5e7-711254900288",
+      "eventId": "6aacce02-b29e-47f4-8e5e-284066bfdb8c",
+      "slug": "montreal-ma-belle-xiaodan-he",
+      "title": "Montréal, ma belle - Xiaodan He",
+      "category": "film",
+      "status": "scheduled",
+      "startsAt": "2027-01-14T00:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "maison-culturelle-et-communautaire-de-montreal-nord-mcc",
+        "name": "Maison Culturelle et Communautaire de Montréal-Nord (MCC)",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/montreal-ma-belle-xiaodan-he",
+      "ticketUrl": "https://lepointdevente.com/billets/8zy270113002",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "62f5f1e5-8da0-482e-8591-d8f4cbb3e3d8",
       "eventId": "84389e0a-2e62-4b28-b439-c06bee3a8eb8",
       "slug": "les-soirees-sonotube-1-de-3",
@@ -45867,6 +45204,89 @@
       ]
     },
     {
+      "id": "40d56908-7987-44cb-8a7d-5beca0b2cace",
+      "eventId": "239fc265-3867-4a84-ba4f-85c23853f48d",
+      "slug": "impro-tarot-improvisation",
+      "title": "Impro Tarot : Improvisation",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-14T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "theatre-la-comedie-de-montreal",
+        "name": "Théâtre La Comédie de Montréal",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/impro-tarot-improvisation",
+      "ticketUrl": "https://www.eventbrite.ca/e/impro-tarot-improvisation-tickets-2004864342217",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "004c5783-9898-4ff7-b565-2791604ea511",
+      "eventId": "78d2a4a8-be0f-44eb-ba9a-8d67f6977774",
+      "slug": "wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-english",
+      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in English",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-14T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-13",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "lord-william-pub",
+        "name": "Lord William Pub",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/wednesday-night-comedy-show-in-montreal-open-mic-comedy-in-english",
+      "ticketUrl": "https://lepointdevente.com/billets/61z261021001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "004b2ee3-3f1e-4d94-b06e-9c54c0e4c828",
       "eventId": "236dfcb3-e50c-46a0-acc9-95261e8f3abd",
       "slug": "alex-roy",
@@ -45940,6 +45360,40 @@
       ]
     },
     {
+      "id": "d9b2469e-880a-464d-800a-bd74cb4eb457",
+      "eventId": "cbd434cf-78cf-4b8d-b02b-835e80952b3e",
+      "slug": "basketball-mcgill-uqam",
+      "title": "Basketball - MCGILL@UQAM",
+      "category": "sports",
+      "status": "scheduled",
+      "startsAt": "2027-01-14T23:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "centre-sportif-uqam",
+        "name": "Centre sportif uqam",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/basketball-mcgill-uqam",
+      "ticketUrl": "https://lepointdevente.com/billets/wyw270114001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "96d185f9-9be9-4e1f-aee4-859c4f6ef687",
       "eventId": "f3439bc0-0af1-4793-b609-21a82c9410a1",
       "slug": "atsuko-okatsuka-the-big-bowl-tour",
@@ -45975,6 +45429,40 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "bb5faebd-fec5-45df-a81d-38bc2ef245ba",
+      "eventId": "11f5dff9-1595-40cb-92b4-5418b9dc8936",
+      "slug": "trace-ton-chemin-organisme-c-a-u-s-e",
+      "title": "Trace ton chemin - Organisme C.A.U.S.E.",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2027-01-15T00:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "maison-culturelle-et-communautaire-de-montreal-nord-mcc",
+        "name": "Maison Culturelle et Communautaire de Montréal-Nord (MCC)",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/trace-ton-chemin-organisme-c-a-u-s-e",
+      "ticketUrl": "https://lepointdevente.com/billets/8zy270114001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -46137,6 +45625,108 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "49ac18f0-45a7-48c5-9b9e-69aa82ec161e",
+      "eventId": "2638147a-7550-495f-a2dc-4fbb3892990c",
+      "slug": "stakiltour-14-janvier",
+      "title": "Stakiltour - 14 janvier",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-15T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "bar-le-jockey",
+        "name": "Bar le Jockey",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/stakiltour-14-janvier",
+      "ticketUrl": "https://lepointdevente.com/billets/2qw270114001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "55f6c6bd-9f49-4bcc-976e-bd9702026afd",
+      "eventId": "c4123d59-e638-4227-bd9c-aeb3eda5cd65",
+      "slug": "derek-wood-presente-le-snatch-game-2027-01-14",
+      "title": "Derek Wood présente Le Snatch Game",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2027-01-15T02:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "cabaret-mado",
+        "name": "Cabaret Mado",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/derek-wood-presente-le-snatch-game-2027-01-14",
+      "ticketUrl": "https://lepointdevente.com/billets/snatch202701",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
+      "id": "c727a8fe-b671-40c8-a0bd-abaed6faa0e5",
+      "eventId": "b003eaaa-753f-4710-8c32-fa00be659d20",
+      "slug": "hoecus-pocus-drags-et-magies",
+      "title": "HOEcus Pocus | Drags et Magies",
+      "category": "other",
+      "status": "scheduled",
+      "startsAt": "2027-01-15T02:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "stock-bar",
+        "name": "Stock bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/hoecus-pocus-drags-et-magies",
+      "ticketUrl": "https://lepointdevente.com/billets/4dm270115001",
+      "sources": [
+        "Lepointdevente Montréal (weeks 4-6)"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
         }
       ]
     },
@@ -47645,6 +47235,50 @@
       ]
     },
     {
+      "id": "6d29ff60-be9a-483b-bf6c-fcc18a63a5d0",
+      "eventId": "239fc265-3867-4a84-ba4f-85c23853f48d",
+      "slug": "impro-tarot-improvisation",
+      "title": "Impro Tarot : Improvisation",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-21T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-21T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2027-01-20",
+      "ageRestriction": null,
+      "importance": 22,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "theatre-la-comedie-de-montreal",
+        "name": "Théâtre La Comédie de Montréal",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/impro-tarot-improvisation",
+      "ticketUrl": "https://www.eventbrite.ca/e/impro-tarot-improvisation-tickets-2004864342217",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        }
+      ]
+    },
+    {
       "id": "488c9dd4-dea1-450c-b07b-b29ab0b55a8b",
       "eventId": "bec1cb12-810d-4870-a613-7d10d363129f",
       "slug": "stephane-rousseau",
@@ -47686,45 +47320,6 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "6d29ff60-be9a-483b-bf6c-fcc18a63a5d0",
-      "eventId": "239fc265-3867-4a84-ba4f-85c23853f48d",
-      "slug": "impro-tarot-improvisation",
-      "title": "Impro Tarot : Improvisation",
-      "category": "comedy",
-      "status": "scheduled",
-      "startsAt": "2027-01-21T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2027-01-21T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2027-01-20",
-      "ageRestriction": null,
-      "importance": 10,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "theatre-la-comedie-de-montreal",
-        "name": "Théâtre La Comédie de Montréal",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/impro-tarot-improvisation",
-      "ticketUrl": "https://www.eventbrite.ca/e/impro-tarot-improvisation-tickets-2004864342217",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "comedy",
-          "label": "Comedy"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
         }
       ]
     },
@@ -50632,6 +50227,95 @@
           "kind": "provider",
           "tag": "casa-del-popolo",
           "label": "Casa del Popolo"
+        }
+      ]
+    },
+    {
+      "id": "d23d733a-5731-4acf-b334-cbbaba438873",
+      "eventId": "dfdc6c2a-bc10-4b04-b8e3-8a9d5153fb2b",
+      "slug": "p-a-methot",
+      "title": "P-A Méthot",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-31T20:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": null,
+      "doorsAt": null,
+      "nightDate": "2027-01-31",
+      "ageRestriction": null,
+      "importance": 26,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "theatre-manuvie",
+        "name": "Théâtre Manuvie",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/p-a-methot",
+      "ticketUrl": "https://www.ticketmaster.ca/pa-methot-brossard-quebec-01-31-2027/event/3100653C95072A99",
+      "sources": [
+        "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)",
+        "Ticketmaster Discovery — Montréal"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "ticketmaster-pinned-venues-fairmount-theatre-theatre-manuvie",
+          "label": "Ticketmaster (pinned venues: Fairmount Theatre, Théâtre Manuvie, Place Bell, IGA Stadium)"
+        },
+        {
+          "kind": "provider",
+          "tag": "ticketmaster-discovery-montreal",
+          "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "ccc9f1a0-1b19-403a-ba6a-01231ea9ba0a",
+      "eventId": "21a71621-b380-438d-8985-67ae72947d04",
+      "slug": "sunday-night-improv",
+      "title": "Sunday Night Improv",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2027-01-31T23:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-02-01T02:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2027-01-31",
+      "ageRestriction": null,
+      "importance": 34,
+      "outdoors": false,
+      "confidence": "confirmed",
+      "venue": {
+        "slug": "theatre-sainte-catherine",
+        "name": "Théâtre Sainte-Catherine",
+        "neighbourhood": "Quartier des Spectacles"
+      },
+      "url": "https://montreal.hasthings.com/events/sunday-night-improv",
+      "ticketUrl": "https://lepointdevente.com/billets/sundaynightimprov2",
+      "sources": [
+        "Théâtre Sainte-Catherine calendar"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal",
+          "label": "Lepointdevente Montréal"
+        },
+        {
+          "kind": "provider",
+          "tag": "lepointdevente-montreal-weeks-4-6",
+          "label": "Lepointdevente Montréal (weeks 4-6)"
+        },
+        {
+          "kind": "provider",
+          "tag": "theatre-sainte-catherine",
+          "label": "Théâtre Sainte-Catherine"
         }
       ]
     }
