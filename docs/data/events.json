@@ -3,13 +3,13 @@
     "title": "Montreal Fun Unlocked",
     "source": "https://montreal.hasthings.com/api/events",
     "sourceDocumentation": "https://montreal.hasthings.com/feeds",
-    "lastSuccessfulCollection": "2026-12-11T03:06:11Z",
-    "collectionDateFixedEst": "2026-12-10",
-    "windowFrom": "2026-12-11T03:06:00Z",
-    "windowTo": "2027-02-09T03:06:00Z",
+    "lastSuccessfulCollection": "2026-12-11T05:51:40Z",
+    "collectionDateFixedEst": "2026-12-11",
+    "windowFrom": "2026-12-11T05:51:00Z",
+    "windowTo": "2027-02-09T05:51:00Z",
     "windowDays": 60,
     "timezone": "America/Toronto",
-    "uniqueShowtimeCount": 1080,
+    "uniqueShowtimeCount": 1093,
     "outOfWindowRemoved": 0,
     "duplicatesRemoved": 0,
     "pagesRetrieved": 3,
@@ -21,7 +21,7 @@
     "reportedTotalsByPage": [
       501,
       1001,
-      1080
+      1093
     ],
     "paginationComplete": true,
     "license": {
@@ -1285,84 +1285,6 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
-        }
-      ]
-    },
-    {
-      "id": "6ce6ba7f-58eb-4091-ac1c-085d5c4d9528",
-      "eventId": "623e4356-9584-4522-bf9c-4999a817b8ef",
-      "slug": "hunk-o-mania-male-strip-club-montreal-male-revue-male-strippers-montreal-2026-10-16",
-      "title": "Hunk-O-Mania Male Strip Club Montreal |Male Revue| Male Strippers Montreal",
-      "category": "theatre",
-      "status": "scheduled",
-      "startsAt": "2026-12-12T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-12T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-11",
-      "ageRestriction": null,
-      "importance": 14,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "hunk-o-mania-male-revue",
-        "name": "Hunk-O-Mania Male Revue",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/hunk-o-mania-male-strip-club-montreal-male-revue-male-strippers-montreal-2026-10-16",
-      "ticketUrl": "https://www.eventbrite.ca/e/hunk-o-mania-male-strip-club-montreal-male-revue-male-strippers-montreal-tickets-1909557440709",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "dance",
-          "label": "Dance"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
-        }
-      ]
-    },
-    {
-      "id": "45c26efa-acd4-497a-a0e2-04a43aecdf25",
-      "eventId": "9691eaa8-f455-4dfb-9a70-7d2b90538c2e",
-      "slug": "muscle-men-male-strippers-revue-and-male-strip-club-shows-montreal-2026-10-30",
-      "title": "Muscle Men Male Strippers Revue & Male Strip Club Shows Montreal",
-      "category": "theatre",
-      "status": "scheduled",
-      "startsAt": "2026-12-12T01:00:00.000Z",
-      "startTimeKnown": true,
-      "endsAt": "2026-12-12T03:00:00.000Z",
-      "doorsAt": null,
-      "nightDate": "2026-12-11",
-      "ageRestriction": null,
-      "importance": 14,
-      "outdoors": false,
-      "confidence": "single-source",
-      "venue": {
-        "slug": "muscle-men-male-strippers-revue",
-        "name": "Muscle Men Male Strippers Revue",
-        "neighbourhood": null
-      },
-      "url": "https://montreal.hasthings.com/events/muscle-men-male-strippers-revue-and-male-strip-club-shows-montreal-2026-10-30",
-      "ticketUrl": "https://www.eventbrite.ca/e/muscle-men-male-strippers-revue-male-strip-club-shows-montreal-tickets-1965635660173",
-      "sources": [
-        "Eventbrite — Montréal directory"
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "tag": "dance",
-          "label": "Dance"
-        },
-        {
-          "kind": "provider",
-          "tag": "eventbrite",
-          "label": "Eventbrite"
         }
       ]
     },
@@ -3570,7 +3492,7 @@
       "endsAt": null,
       "doorsAt": null,
       "nightDate": "2026-12-12",
-      "ageRestriction": "18+",
+      "ageRestriction": null,
       "importance": 14,
       "outdoors": false,
       "confidence": "confirmed",
@@ -6100,6 +6022,45 @@
       ]
     },
     {
+      "id": "27aac6a6-f151-47d7-91f7-f48e8ce4fcdc",
+      "eventId": "6adde4ed-e432-4f0f-8294-d6dc0e4144a5",
+      "slug": "still-up-indie-sleaze-party-at-artloft",
+      "title": "still up? - Indie Sleaze Party at Artloft",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2026-12-13T04:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-13T08:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-12",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "artloft-media",
+        "name": "Artloft Media",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/still-up-indie-sleaze-party-at-artloft",
+      "ticketUrl": "https://www.eventbrite.ca/e/still-up-indie-sleaze-party-at-artloft-tickets-2006438674086",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "indie",
+          "label": "Indie"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "37aeccef-79ee-48da-a949-f80aaddb3c87",
       "eventId": "fa79af5d-d2f5-49f3-8781-1144e688575d",
       "slug": "la-veuve-noire-troupe-recreative-du-theatre-sans-nombre",
@@ -7056,7 +7017,7 @@
       "id": "ec745e24-fda8-44e8-97d0-be9099906bc2",
       "eventId": "213c0c45-8b55-4d21-8a85-ac3ffeb5f304",
       "slug": "montreal-improv-term-6-grad-show-longform-1-with-dale",
-      "title": "Montreal Improv Term 6 Grad Show - Level 3 + Narrative 1 with Monika",
+      "title": "Montreal Improv Term 6 Grad Show - The Horde with Vance",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-13T23:30:00.000Z",
@@ -7393,7 +7354,7 @@
       "endsAt": null,
       "doorsAt": null,
       "nightDate": "2026-12-13",
-      "ageRestriction": "18+",
+      "ageRestriction": null,
       "importance": 10,
       "outdoors": false,
       "confidence": "confirmed",
@@ -8405,6 +8366,45 @@
       ]
     },
     {
+      "id": "54d230fb-c4de-41a2-ab4b-00e8fb4248d1",
+      "eventId": "213c0c45-8b55-4d21-8a85-ac3ffeb5f304",
+      "slug": "montreal-improv-term-6-grad-show-longform-1-with-dale",
+      "title": "Montreal Improv Term 6 Grad Show - The Horde with Vance",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-14T23:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-15T00:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-14",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "impro-montreal-montreal-improv",
+        "name": "Impro Montréal / Montreal Improv",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/montreal-improv-term-6-grad-show-longform-1-with-dale",
+      "ticketUrl": "https://www.eventbrite.ca/e/montreal-improv-term-6-grad-show-harold-1-monoscene-2-with-stefan-joe-tickets-2005934843114",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "363b644a-d792-4461-be36-d97263a8e784",
       "eventId": "88e34886-a039-44b3-9e0d-c5b70b65748e",
       "slug": "pour-toi-en-direct-presente-par-tiktok-et-la-td",
@@ -9138,6 +9138,45 @@
       ]
     },
     {
+      "id": "d3810fe5-8e48-4b35-a127-30563e24a1a5",
+      "eventId": "45b1972c-51e7-4b15-a9fa-f5cf430f7bc1",
+      "slug": "comedy-night-at-mckibbin-s",
+      "title": "Comedy Night At Mckibbin's",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-15T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-15T02:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-14",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "1424-rue-bishop",
+        "name": "1424 Rue Bishop",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/comedy-night-at-mckibbin-s",
+      "ticketUrl": "https://www.eventbrite.ca/e/comedy-night-at-mckibbins-tickets-2006367602509",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "d784599d-51da-498d-91ef-89e600b24a84",
       "eventId": "8710d13d-a086-425d-8220-28416db48929",
       "slug": "humour-lundi-drole-stand-up-comedie-rire-gratuit-droledelundi-com",
@@ -9671,7 +9710,7 @@
       "id": "96737cfa-e7db-4b8d-aff9-395b6e9a2153",
       "eventId": "213c0c45-8b55-4d21-8a85-ac3ffeb5f304",
       "slug": "montreal-improv-term-6-grad-show-longform-1-with-dale",
-      "title": "Montreal Improv Term 6 Grad Show - Level 3 + Narrative 1 with Monika",
+      "title": "Montreal Improv Term 6 Grad Show - The Horde with Vance",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-15T23:30:00.000Z",
@@ -12030,10 +12069,88 @@
       ]
     },
     {
+      "id": "7c4e87fd-9bde-4f2b-a515-a503f87607e7",
+      "eventId": "2b90faf2-8a97-4339-ae52-3f878488986d",
+      "slug": "the-comedy-lab-show-wednesday-november-25th-2026",
+      "title": "The Comedy Lab Show - Wednesday December 16th, 2026, 8pm",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-17T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-17T02:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-16",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "the-comedy-nest",
+        "name": "The Comedy Nest",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/the-comedy-lab-show-wednesday-november-25th-2026",
+      "ticketUrl": "https://www.eventbrite.ca/e/the-comedy-lab-show-wednesday-december-16th-2026-8pm-tickets-2005713958442",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "2ac15103-0eb8-4dca-848a-7841560c99a8",
+      "eventId": "9f989e6d-086d-429d-b614-a351b457b8f4",
+      "slug": "trivia-night-at-hurley-s-2026-12-09",
+      "title": "Trivia Night At Hurley's",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2026-12-17T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-17T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-16",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "hurley-s-irish-pub",
+        "name": "Hurley's Irish Pub",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/trivia-night-at-hurley-s-2026-12-09",
+      "ticketUrl": "https://www.eventbrite.ca/e/trivia-night-at-hurleys-tickets-1316580420479",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "gaming",
+          "label": "Gaming"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "34c2293c-b923-4666-b34b-8e3653c20ddd",
       "eventId": "6ea49d9e-b77e-4379-a115-7db375f68fb4",
       "slug": "wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
-      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
+      "title": "WEDNESDAY Comedy Show in Montreal | Open Mic in Griffintown - January 13",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-17T01:00:00.000Z",
@@ -13680,6 +13797,45 @@
       ]
     },
     {
+      "id": "2fdb97fd-00c6-41f7-bd2b-422de1399c0b",
+      "eventId": "43eb795b-34ab-4931-ab21-15c7fbfc38d8",
+      "slug": "english-stand-up-comedy-night",
+      "title": "English Stand-Up Comedy Night",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-18T01:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-18T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-17",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "restaurant-mon-nan",
+        "name": "Restaurant Mon Nan",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/english-stand-up-comedy-night",
+      "ticketUrl": "https://www.eventbrite.ca/e/english-stand-up-comedy-night-tickets-1144630634039",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "4ef77e7d-28a8-46eb-a1d5-cbfddf0f9cd7",
       "eventId": "3a6fbce5-9948-41d6-93a9-b13ec293b13d",
       "slug": "old-port-comedy-night-every-thursday-2026-11-26",
@@ -13706,6 +13862,84 @@
         "Eventbrite — Montréal directory"
       ],
       "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "262f8998-5499-48d1-9af5-cb21f8b5533e",
+      "eventId": "34963d95-fd1c-4557-861b-4b339cb4f415",
+      "slug": "the-remedy-the-1-thursday-night-stand-up-english-comedy-show-2026-09-24",
+      "title": "The Remedy: The #1 Thursday Night Stand-Up English Comedy Show",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-18T01:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-18T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-17",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "montreal-comedy-club-at-deli-planet-inside-central-station",
+        "name": "MONTREAL COMEDY CLUB AT Deli Planet ( INSIDE CENTRAL STATION )",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/the-remedy-the-1-thursday-night-stand-up-english-comedy-show-2026-09-24",
+      "ticketUrl": "https://www.eventbrite.com/e/the-remedy-the-1-thursday-night-stand-up-english-comedy-show-tickets-1689271369139",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "cc117b46-5ca6-4206-adc9-5892721e9e7d",
+      "eventId": "18def1b9-d529-4b4f-91eb-af3b413d0b9a",
+      "slug": "1-english-thursday-night-stand-up-comedy-show-in-montreal-2026-11-19",
+      "title": "#1 English Thursday Night Stand-Up Comedy Show In Montreal",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-18T01:35:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-18T03:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-17",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "montreal-comedy-club-montreal-comedy-shows",
+        "name": "Montreal Comedy Club , Montreal Comedy shows",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/1-english-thursday-night-stand-up-comedy-show-in-montreal-2026-11-19",
+      "ticketUrl": "https://www.eventbrite.ca/e/1-english-thursday-night-stand-up-comedy-show-in-montreal-tickets-2004901251614",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
         {
           "kind": "provider",
           "tag": "eventbrite",
@@ -14388,7 +14622,7 @@
       "endsAt": null,
       "doorsAt": null,
       "nightDate": "2026-12-18",
-      "ageRestriction": "18+",
+      "ageRestriction": null,
       "importance": 14,
       "outdoors": false,
       "confidence": "confirmed",
@@ -15031,7 +15265,7 @@
       "id": "e7e8c651-5116-4193-baf5-6a3826f7f18d",
       "eventId": "9eb854ec-dd15-4757-9814-ebb13c231d22",
       "slug": "home-for-the-ha-lidays-saturday-december-26th-8pm",
-      "title": "Home for the Ha-Lidays - Friday December 18th, 2026, 8pm",
+      "title": "Home for the Ha-Lidays - Saturday December 19th, 8pm",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-19T01:00:00.000Z",
@@ -15102,6 +15336,45 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "f366d183-bed9-4e65-944f-4fb9dcce7085",
+      "eventId": "039ad3c7-5456-4e5c-af5f-06b041cdd38a",
+      "slug": "montreal-comedy-show-at-estrella-bar-friday-madmix-early-show",
+      "title": "Montreal Comedy Show at Estrella Bar (Friday MADMIX Early Show)",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-19T02:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-18",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "montreal-comedyville-at-estrella-resto-bar",
+        "name": "Montreal Comedyville at Estrella Resto - Bar",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/montreal-comedy-show-at-estrella-bar-friday-madmix-early-show",
+      "ticketUrl": "https://www.eventbrite.ca/e/montreal-comedy-show-at-estrella-bar-friday-madmix-early-show-tickets-2006128604660",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
         }
       ]
     },
@@ -16747,6 +17020,45 @@
       ]
     },
     {
+      "id": "27ef7d79-025f-4502-b817-f37173de3e2d",
+      "eventId": "2122f264-d5f8-4114-bb62-cf3af6097f22",
+      "slug": "illusions-the-drag-brunch-montreal-drag-queen-brunch-show-montreal-2026-09-26",
+      "title": "Illusions The Drag Brunch Montreal - Drag Queen Brunch Show - Montreal",
+      "category": "community",
+      "status": "scheduled",
+      "startsAt": "2026-12-19T18:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-19T20:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-19",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "illusions-the-drag-brunch-montreal",
+        "name": "Illusions the Drag Brunch Montreal",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/illusions-the-drag-brunch-montreal-drag-queen-brunch-show-montreal-2026-09-26",
+      "ticketUrl": "https://www.eventbrite.ca/e/illusions-the-drag-brunch-montreal-drag-queen-brunch-show-montreal-tickets-1224997473419",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "theatre",
+          "label": "Theatre"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "46d8a69d-1cc1-48e6-852c-7b6223255f42",
       "eventId": "4049e887-7dd3-47b5-b928-773ae3b5994f",
       "slug": "the-shop-around-the-corner",
@@ -17236,7 +17548,7 @@
       "id": "af67a307-c1e5-4ef6-9c06-30e545785270",
       "eventId": "213c0c45-8b55-4d21-8a85-ac3ffeb5f304",
       "slug": "montreal-improv-term-6-grad-show-longform-1-with-dale",
-      "title": "Montreal Improv Term 6 Grad Show - Level 3 + Narrative 1 with Monika",
+      "title": "Montreal Improv Term 6 Grad Show - The Horde with Vance",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-19T23:30:00.000Z",
@@ -18240,6 +18552,45 @@
           "kind": "series",
           "tag": "festival",
           "label": "Festival"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "1e5ac164-f80f-4f4c-ae39-3eb6cebac3a9",
+      "eventId": "9eb854ec-dd15-4757-9814-ebb13c231d22",
+      "slug": "home-for-the-ha-lidays-saturday-december-26th-8pm",
+      "title": "Home for the Ha-Lidays - Saturday December 19th, 8pm",
+      "category": "comedy",
+      "status": "scheduled",
+      "startsAt": "2026-12-20T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2026-12-20T02:30:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-19",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "the-comedy-nest",
+        "name": "The Comedy Nest",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/home-for-the-ha-lidays-saturday-december-26th-8pm",
+      "ticketUrl": "https://www.eventbrite.ca/e/home-for-the-ha-lidays-friday-december-18th-2026-8pm-tickets-2006031206339",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "comedy",
+          "label": "Comedy"
         },
         {
           "kind": "provider",
@@ -21784,7 +22135,7 @@
       "id": "f7be3f73-b654-4abd-87df-d64a8a190f41",
       "eventId": "6ea49d9e-b77e-4379-a115-7db375f68fb4",
       "slug": "wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
-      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
+      "title": "WEDNESDAY Comedy Show in Montreal | Open Mic in Griffintown - January 13",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-24T01:00:00.000Z",
@@ -22768,7 +23119,7 @@
       "id": "421947c0-b890-4d38-8ab1-706281e95888",
       "eventId": "9eb854ec-dd15-4757-9814-ebb13c231d22",
       "slug": "home-for-the-ha-lidays-saturday-december-26th-8pm",
-      "title": "Home for the Ha-Lidays - Friday December 18th, 2026, 8pm",
+      "title": "Home for the Ha-Lidays - Saturday December 19th, 8pm",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-27T01:00:00.000Z",
@@ -23992,7 +24343,7 @@
       "id": "cff09788-2b07-4bec-a4f5-ae268543df5b",
       "eventId": "9eb854ec-dd15-4757-9814-ebb13c231d22",
       "slug": "home-for-the-ha-lidays-saturday-december-26th-8pm",
-      "title": "Home for the Ha-Lidays - Friday December 18th, 2026, 8pm",
+      "title": "Home for the Ha-Lidays - Saturday December 19th, 8pm",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-28T01:00:00.000Z",
@@ -24300,12 +24651,12 @@
       "id": "e9b12fbc-56ed-4714-a593-11f9976539b6",
       "eventId": "88ab702e-671e-48a6-92cb-379b971783a7",
       "slug": "monday-stand-up-comedy-show-free-comedy-show-in-montreal-2026-12-28",
-      "title": "MONDAY Stand-Up Comedy Show | FREE Comedy Show in Montreal",
+      "title": "MONDAY Stand-Up Comedy Show | FREE Comedy Show in Montreal on December 28",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2026-12-29T01:00:00.000Z",
       "startTimeKnown": true,
-      "endsAt": "2026-12-29T03:00:00.000Z",
+      "endsAt": "2026-12-29T02:30:00.000Z",
       "doorsAt": null,
       "nightDate": "2026-12-28",
       "ageRestriction": null,
@@ -24318,7 +24669,7 @@
         "neighbourhood": null
       },
       "url": "https://montreal.hasthings.com/events/monday-stand-up-comedy-show-free-comedy-show-in-montreal-2026-12-28",
-      "ticketUrl": "https://www.eventbrite.ca/e/monday-stand-up-comedy-show-free-comedy-show-in-montreal-tickets-2004273653451",
+      "ticketUrl": "https://www.eventbrite.ca/e/monday-stand-up-comedy-show-free-comedy-show-in-montreal-on-december-28-tickets-2004273723661",
       "sources": [
         "Eventbrite — Montréal directory",
         "Lepointdevente Montréal",
@@ -26210,6 +26561,45 @@
       ]
     },
     {
+      "id": "33007de6-0c51-4c1a-8d55-75caa20d9216",
+      "eventId": "ee2423a3-4fa8-4930-b859-5dee8490e70c",
+      "slug": "nouvel-an-2027-arcade-illimitee-funhub-montreal",
+      "title": "Nouvel An 2027 : arcade illimitée | FUNHUB Montréal",
+      "category": "dj-party",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T01:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-01T07:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "funhub-montreal-centre-ville",
+        "name": "FUNHUB Montreal (Centre-ville)",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/nouvel-an-2027-arcade-illimitee-funhub-montreal",
+      "ticketUrl": "https://www.eventbrite.ca/e/billets-nouvel-an-2027-arcade-illimitee-funhub-montreal-2005708187180",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "new-years-eve",
+          "label": "New Years Eve"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "5852dbc3-8b79-4f8f-9c1b-dfa36057ccd5",
       "eventId": "b5faf620-3be3-4fe2-a593-08d865104964",
       "slug": "soiree-de-jour-de-l-an",
@@ -27344,6 +27734,45 @@
       },
       "url": "https://montreal.hasthings.com/events/midnight-oasis-montreal-2027-montreal-ultimate-new-years-eve-extravaganza",
       "ticketUrl": "https://www.eventbrite.ca/e/midnight-oasis-montreal-2027-montreal-ultimate-new-years-eve-extravaganza-tickets-2003862024257",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "tag": "new-years-eve",
+          "label": "New Years Eve"
+        },
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
+      "id": "c214629b-d40c-4aee-ae87-aafc8ef627ee",
+      "eventId": "1403ef6b-b72e-45c6-b3c7-bf6b1faffd64",
+      "slug": "new-year-s-eve-party-montreal-2027-hotel-zero-one",
+      "title": "New Year's Eve Party Montreal 2027 | Hotel Zero One",
+      "category": "dj-party",
+      "status": "scheduled",
+      "startsAt": "2027-01-01T03:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-01T08:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2026-12-31",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "hotel-zero1",
+        "name": "Hôtel Zéro1",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/new-year-s-eve-party-montreal-2027-hotel-zero-one",
+      "ticketUrl": "https://www.eventbrite.ca/e/new-years-eve-party-montreal-2027-hotel-zero-one-tickets-2006018919589",
       "sources": [
         "Eventbrite — Montréal directory"
       ],
@@ -29593,7 +30022,7 @@
       "id": "d07a52cb-eebd-44d6-8b4a-c13365f66be3",
       "eventId": "6ea49d9e-b77e-4379-a115-7db375f68fb4",
       "slug": "wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
-      "title": "WEDNESDAY Night Comedy Show in Montreal | Open Mic Comedy in Griffintown",
+      "title": "WEDNESDAY Comedy Show in Montreal | Open Mic in Griffintown - January 13",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-07T01:00:00.000Z",
@@ -29990,6 +30419,40 @@
       ]
     },
     {
+      "id": "72f2c0d4-ee31-40ae-9508-4ed0eed92e46",
+      "eventId": "4c120879-fc3e-4f53-b77a-41e89bddca2c",
+      "slug": "music-mantra-and-meditation-free-weekly-sound-meditation-night-montreal-2027-01-08",
+      "title": "Music, Mantra & Meditation · Free Weekly Sound + Meditation Night, Montreal",
+      "category": "music",
+      "status": "scheduled",
+      "startsAt": "2027-01-08T23:30:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-01-09T01:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2027-01-08",
+      "ageRestriction": null,
+      "importance": 14,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "372-rue-sainte-catherine-ouest",
+        "name": "372 Rue Sainte-Catherine Ouest",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/music-mantra-and-meditation-free-weekly-sound-meditation-night-montreal-2027-01-08",
+      "ticketUrl": "https://www.eventbrite.ca/e/music-mantra-meditation-free-weekly-sound-meditation-night-montreal-tickets-2006021698902",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
+        }
+      ]
+    },
+    {
       "id": "d354c72d-97f3-43fd-a275-08fb2a2d2336",
       "eventId": "9813df69-77b1-48e0-b1ac-5fa4276254c8",
       "slug": "les-nets-de-montreal-v-raptors-905",
@@ -30224,7 +30687,7 @@
       "endsAt": null,
       "doorsAt": null,
       "nightDate": "2027-01-08",
-      "ageRestriction": "18+",
+      "ageRestriction": null,
       "importance": 14,
       "outdoors": false,
       "confidence": "confirmed",
@@ -31581,7 +32044,7 @@
       "eventId": "f91f7bbc-c148-428d-adce-7a87a4987bf5",
       "slug": "lim-passe-de-saison-2026-2027-2026-10-04",
       "title": "LIM - Passe de saison 2026-2027",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-11T00:00:00.000Z",
       "startTimeKnown": true,
@@ -32069,7 +32532,7 @@
       "id": "d0e36874-cc46-448e-8e64-532eed9c0d48",
       "eventId": "b66dad81-ca45-4e84-9f72-a8e224c8e72b",
       "slug": "mardi-soiree-standup-le-main-spectacle-d-humour-a-montreal-12-janvier",
-      "title": "MARDI soirée standup | Le Main spectacle d'humour à Montréal - 26 janvier",
+      "title": "MARDI Soirée Standup Pro | Le Main Spectacle d'Humour à Montréal",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-13T01:00:00.000Z",
@@ -32639,15 +33102,15 @@
       ]
     },
     {
-      "id": "98dde3dd-cd97-4e2a-85a2-ebae8254f29e",
-      "eventId": "30dbea9a-1b21-4d93-94f8-b517a888df58",
-      "slug": "sans-limite-improvisation-2027-01-13",
-      "title": "Sans Limite : Improvisation",
-      "category": "theatre",
+      "id": "82b320de-67e2-4784-a93b-0a9ab23e20b0",
+      "eventId": "6ea49d9e-b77e-4379-a115-7db375f68fb4",
+      "slug": "wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
+      "title": "WEDNESDAY Comedy Show in Montreal | Open Mic in Griffintown - January 13",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-14T01:00:00.000Z",
       "startTimeKnown": true,
-      "endsAt": "2027-01-14T03:00:00.000Z",
+      "endsAt": "2027-01-14T02:30:00.000Z",
       "doorsAt": null,
       "nightDate": "2027-01-13",
       "ageRestriction": null,
@@ -32655,20 +33118,20 @@
       "outdoors": false,
       "confidence": "single-source",
       "venue": {
-        "slug": "theatre-la-comedie-de-montreal",
-        "name": "Théâtre La Comédie de Montréal",
+        "slug": "lord-william-pub",
+        "name": "Lord William Pub",
         "neighbourhood": null
       },
-      "url": "https://montreal.hasthings.com/events/sans-limite-improvisation-2027-01-13",
-      "ticketUrl": "https://www.eventbrite.ca/e/sans-limite-improvisation-tickets-2004864210824",
+      "url": "https://montreal.hasthings.com/events/wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16",
+      "ticketUrl": "https://www.eventbrite.ca/e/wednesday-comedy-show-in-montreal-open-mic-in-griffintown-december-16-tickets-2003266631421",
       "sources": [
         "Eventbrite — Montréal directory"
       ],
       "tags": [
         {
           "kind": "genre",
-          "tag": "dance",
-          "label": "Dance"
+          "tag": "comedy",
+          "label": "Comedy"
         },
         {
           "kind": "provider",
@@ -35681,7 +36144,7 @@
       "eventId": "f91f7bbc-c148-428d-adce-7a87a4987bf5",
       "slug": "lim-passe-de-saison-2026-2027-2026-10-04",
       "title": "LIM - Passe de saison 2026-2027",
-      "category": "music",
+      "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-18T01:00:00.000Z",
       "startTimeKnown": true,
@@ -39000,7 +39463,7 @@
       "id": "82fd83e6-dc30-418d-bdc3-9e746abcb2f0",
       "eventId": "b66dad81-ca45-4e84-9f72-a8e224c8e72b",
       "slug": "mardi-soiree-standup-le-main-spectacle-d-humour-a-montreal-12-janvier",
-      "title": "MARDI soirée standup | Le Main spectacle d'humour à Montréal - 26 janvier",
+      "title": "MARDI Soirée Standup Pro | Le Main Spectacle d'Humour à Montréal",
       "category": "comedy",
       "status": "scheduled",
       "startsAt": "2027-01-27T01:00:00.000Z",
@@ -42427,6 +42890,40 @@
           "kind": "provider",
           "tag": "ticketmaster-discovery-montreal",
           "label": "Ticketmaster Discovery — Montréal"
+        }
+      ]
+    },
+    {
+      "id": "ac1fa893-8a16-4c0a-b873-db3731c9f152",
+      "eventId": "0fb28407-19e3-4259-be74-32c309eb11b5",
+      "slug": "vernissage-sabine-monnin-collages-poetiques-5-a-7",
+      "title": "Vernissage · Sabine Monnin - Collages poétiques (5 à 7)",
+      "category": "art",
+      "status": "scheduled",
+      "startsAt": "2027-02-07T22:00:00.000Z",
+      "startTimeKnown": true,
+      "endsAt": "2027-02-08T00:00:00.000Z",
+      "doorsAt": null,
+      "nightDate": "2027-02-07",
+      "ageRestriction": null,
+      "importance": 10,
+      "outdoors": false,
+      "confidence": "single-source",
+      "venue": {
+        "slug": "la-brassee",
+        "name": "La Brassée",
+        "neighbourhood": null
+      },
+      "url": "https://montreal.hasthings.com/events/vernissage-sabine-monnin-collages-poetiques-5-a-7",
+      "ticketUrl": "https://www.eventbrite.ca/e/vernissage-sabine-monnin-collages-poetiques-5-a-7-tickets-1998055843815",
+      "sources": [
+        "Eventbrite — Montréal directory"
+      ],
+      "tags": [
+        {
+          "kind": "provider",
+          "tag": "eventbrite",
+          "label": "Eventbrite"
         }
       ]
     },
